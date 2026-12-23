@@ -1,0 +1,753 @@
+{
+ "atualizado": "2026-12-23",
+ "perfil": {
+  "usuario": "studioluz.brand",
+  "nome": "Studio Luz | Branding e Marketing",
+  "categoria": "",
+  "posts": "11",
+  "seguidores": "62",
+  "seguindo": "21",
+  "bio": [
+   "Branding e marketing estratégico para marcas fortes.",
+   "Do diagnóstico à presença no mercado.",
+   "Brasília 📍"
+  ],
+  "link": "www.studioluzbrand.com",
+  "destaques": [],
+  "avatar": "artes/perfil/avatar.jpg?v=202612230909"
+ },
+ "destaques": [],
+ "posts": [
+  {
+   "id": "3-perguntas",
+   "data": "2026-12-26",
+   "titulo": "3 perguntas pra sua marca antes de 2027",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Três perguntas pra fazer pra sua marca antes de virar o ano. Se alguma travou, é por ela que a gente começa.\nQual foi a mais difícil de responder?",
+   "nota": "",
+   "historico": [],
+   "slides": [
+    "artes/3-perguntas/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/3-perguntas/capa.jpg?v=202612230909",
+   "video": "artes/3-perguntas/video.mp4"
+  },
+  {
+   "id": "brasilia-carrossel",
+   "data": "2026-12-27",
+   "titulo": "Brasília Iluminação",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Quem projeta luz em Brasília não precisa procurar referência longe.\n\nNo rebranding da Brasília Iluminação, o nome ficou e o símbolo nasceu da cidade: as colunas de Niemeyer viram um feixe de luz que atravessa o B, os azulejos de Athos Bulcão viram padrão e a paleta traz o calor do fim de tarde.\n\nArrasta para ver de onde saiu cada escolha. Se a sua marca também precisa contar melhor o que você faz, me chama no direct.",
+   "nota": "Card 1: a capa do Canva é diferente da que está no Drive. Vale a do Canva.",
+   "historico": [],
+   "slides": [
+    "artes/brasilia-carrossel/01.jpg?v=202612230909",
+    "artes/brasilia-carrossel/02.jpg?v=202612230909",
+    "artes/brasilia-carrossel/03.jpg?v=202612230909",
+    "artes/brasilia-carrossel/04.jpg?v=202612230909",
+    "artes/brasilia-carrossel/05.jpg?v=202612230909",
+    "artes/brasilia-carrossel/06.jpg?v=202612230909",
+    "artes/brasilia-carrossel/07.jpg?v=202612230909",
+    "artes/brasilia-carrossel/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/brasilia-carrossel/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "6-anos",
+   "data": "2026-12-29",
+   "titulo": "O que eu aprendi criando marcas nos últimos 6 anos",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Seis anos criando marcas me ensinaram mais sobre ouvir do que sobre desenhar.\n\nReuni aqui o que ficou desse tempo, para você usar na sua marca também, com ou sem designer por perto.\n\nQual desses aprendizados você leva para 2027? Me conta, e me segue para acompanhar o que vem por aí.",
+   "nota": "O card 7 anuncia o seu rebranding (\"Ano que vem tem marca nova\"). Como o post do rebranding ficou em stand-by, confirme se esse card fica.",
+   "historico": [],
+   "slides": [
+    "artes/6-anos/01.jpg?v=202612230909",
+    "artes/6-anos/02.jpg?v=202612230909",
+    "artes/6-anos/03.jpg?v=202612230909",
+    "artes/6-anos/04.jpg?v=202612230909",
+    "artes/6-anos/05.jpg?v=202612230909",
+    "artes/6-anos/06.jpg?v=202612230909",
+    "artes/6-anos/07.jpg?v=202612230909",
+    "artes/6-anos/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/6-anos/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "ankraz-carrossel",
+   "data": "2026-12-30",
+   "titulo": "Ankraz",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Ankraz vem de âncora: chão firme, com horizonte.\n\nA incorporadora cresceu, mas ainda era lembrada por um produto só. Criei o nome e a marca para acompanhar esse tamanho: uma marca-mãe, três linhas (Conquista, Horizonte e Legado) e uma seta que vai do cartão ao canteiro de obra.\n\nA análise de viabilidade do nome no INPI foi da Aires Paiva Advocacia.\n\nA sua marca acompanha o tamanho da sua empresa? Me chama no direct.",
+   "nota": "Cards 4, 6 e 7 mudaram no Canva: falta atualizar no Drive. Sai antes do \"obrigada por 2026\", como combinado no roteiro.",
+   "historico": [],
+   "slides": [
+    "artes/ankraz-carrossel/01.jpg?v=202612230909",
+    "artes/ankraz-carrossel/02.jpg?v=202612230909",
+    "artes/ankraz-carrossel/03.jpg?v=202612230909",
+    "artes/ankraz-carrossel/04.jpg?v=202612230909",
+    "artes/ankraz-carrossel/05.jpg?v=202612230909",
+    "artes/ankraz-carrossel/06.jpg?v=202612230909",
+    "artes/ankraz-carrossel/07.jpg?v=202612230909",
+    "artes/ankraz-carrossel/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/ankraz-carrossel/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "obrigada-2026",
+   "data": "2026-12-31",
+   "titulo": "Obrigada por 2026",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Esse ano foi feito de marcas que saíram do papel e de clientes que decidiram junto comigo. Obrigada a cada um que confiou, e a você que acompanha por aqui.\nAté 2027.",
+   "nota": "",
+   "historico": [],
+   "slides": [
+    "artes/obrigada-2026/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/obrigada-2026/capa.jpg?v=202612230909",
+   "video": "artes/obrigada-2026/video.mp4"
+  },
+  {
+   "id": "sife",
+   "data": "2027-01-02",
+   "titulo": "Sife Arquitetura",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Trocar o nome seria jogar fora um ativo.\n\nA Sife Arquitetura já tinha um nome registrado e reconhecido. O que ficou para trás foi a identidade visual. Então o nome continuou e a marca foi redesenhada, com cuidado especial na cor impressa, porque em arquitetura a marca aparece muito no material físico.\n\nVocê manteria o nome da sua empresa se fosse refazer a marca hoje?",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/sife/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sife/capa.jpg?v=202612230909",
+   "video": "artes/sife/video.mp4"
+  },
+  {
+   "id": "4-etapas",
+   "data": "2027-01-03",
+   "titulo": "Uma marca em 4 etapas",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Toda marca que eu crio passa por quatro etapas, sempre na mesma ordem: escutar, estratégia, desenho e sistema.\n\nNeste vídeo, mostro cada uma no rebranding do Instituto Couto. Lá, o ponto de partida foi entender o método da casa. O símbolo veio depois, como consequência.\n\nQual dessas etapas você acha que mais gente pula?",
+   "nota": "⚠️ Corrigir no vídeo: há letra manuscrita em dourado; o combinado é roxo claro.",
+   "historico": [],
+   "slides": [
+    "artes/4-etapas/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/4-etapas/capa.jpg?v=202612230909",
+   "video": "artes/4-etapas/video.mp4"
+  },
+  {
+   "id": "moviatto-carrossel",
+   "data": "2027-01-05",
+   "titulo": "Moviatto",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Uma produtora que vive de movimento não podia ter uma marca parada.\n\nA Moviatto tem mais de nove anos de audiovisual e chegou com o nome novo já escolhido. No rebranding, a assinatura parece riscada num gesto só, as cores vêm do set e os feixes de luz viraram estilo visual.\n\nArrasta para ver o antes e o depois. Se a sua empresa também mudou de tamanho, me chama no direct.",
+   "nota": "⚠️ Corrigir no card 7: a camiseta aparece com a frase na frente; o cliente quer no verso. Card 2: o texto mudou no Canva. Falta atualizar no Drive.",
+   "historico": [],
+   "slides": [
+    "artes/moviatto-carrossel/01.jpg?v=202612230909",
+    "artes/moviatto-carrossel/02.jpg?v=202612230909",
+    "artes/moviatto-carrossel/03.jpg?v=202612230909",
+    "artes/moviatto-carrossel/04.jpg?v=202612230909",
+    "artes/moviatto-carrossel/05.jpg?v=202612230909",
+    "artes/moviatto-carrossel/06.jpg?v=202612230909",
+    "artes/moviatto-carrossel/07.jpg?v=202612230909",
+    "artes/moviatto-carrossel/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/moviatto-carrossel/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "criacao-gestao",
+   "data": "2027-01-06",
+   "titulo": "Da criação à gestão",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Criar a marca é o começo. O valor dela se constrói depois, em cada post, todo mês.\n\nNeste carrossel estão três marcas que eu acompanho, em momentos diferentes: Sife Arquitetura, OitoporUm e Vitalícia. O caminho é o mesmo: primeiro a estratégia de comunicação, depois o calendário.\n\nA gestão de marca tem lista restrita. Para se candidatar, preenche o formulário no link da bio.",
+   "nota": "⚠️ Corrigir no card 11: 263 é o número de publicações no print, não de pessoas alcançadas. Card 14: o texto diz 3 posts e o print mostra 0. Card 3: diz que a Sife foi \"criada em 2025\", mas foi rebranding de um nome que já existia.",
+   "historico": [],
+   "slides": [
+    "artes/criacao-gestao/01.jpg?v=202612230909",
+    "artes/criacao-gestao/02.jpg?v=202612230909",
+    "artes/criacao-gestao/03.jpg?v=202612230909",
+    "artes/criacao-gestao/04.jpg?v=202612230909",
+    "artes/criacao-gestao/05.jpg?v=202612230909",
+    "artes/criacao-gestao/06.jpg?v=202612230909",
+    "artes/criacao-gestao/07.jpg?v=202612230909",
+    "artes/criacao-gestao/08.jpg?v=202612230909",
+    "artes/criacao-gestao/09.jpg?v=202612230909",
+    "artes/criacao-gestao/10.jpg?v=202612230909",
+    "artes/criacao-gestao/11.jpg?v=202612230909",
+    "artes/criacao-gestao/12.jpg?v=202612230909",
+    "artes/criacao-gestao/13.jpg?v=202612230909",
+    "artes/criacao-gestao/14.jpg?v=202612230909",
+    "artes/criacao-gestao/15.jpg?v=202612230909",
+    "artes/criacao-gestao/16.jpg?v=202612230909"
+   ],
+   "capa": "artes/criacao-gestao/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "casas-mor",
+   "data": "2027-01-07",
+   "titulo": "Casas MOR",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Duas marcas, um mesmo arco.\n\nO grupo Casas MOR estava nascendo e precisava de duas identidades ao mesmo tempo: a do grupo e a do primeiro lançamento, o Mansões Flor do Cerrado. O símbolo que une as duas é um arco da arquitetura do Oriente Médio, ligado à história do fundador.\n\nCada empreendimento ganha nome e cor próprios. O arco assina todos.",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/casas-mor/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/casas-mor/capa.jpg?v=202612230909",
+   "video": "artes/casas-mor/video.mp4"
+  },
+  {
+   "id": "leo-cacau",
+   "data": "2027-01-09",
+   "titulo": "Léo Cacau",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Quem compra um bom chocolate quer saber de onde vem o cacau. E quem está por trás dele.\n\nNo rebranding da Léo Cacau, o fundador virou símbolo, com chapéu e tudo. Em volta dele, o cacau e uma paleta de terra.\n\nQue parte da sua história ainda não aparece na sua marca?",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/leo-cacau/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/leo-cacau/capa.jpg?v=202612230909",
+   "video": "artes/leo-cacau/video.mp4"
+  },
+  {
+   "id": "araujo",
+   "data": "2027-01-12",
+   "titulo": "Araújo Security",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "O pedido era uma marca minimalista com a letra A. O mercado já estava cheio delas.\n\nPor isso, antes de desenhar, mapeei a concorrência da Araújo Security, corretora de seguros empresariais. O minimalismo ficou, mas ganhou função: o ponto da letra marca onde a proteção começa.\n\nNa sua área, o que todas as marcas têm de igual?",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/araujo/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/araujo/capa.jpg?v=202612230909",
+   "video": "artes/araujo/video.mp4"
+  },
+  {
+   "id": "o-que-recebe",
+   "data": "2027-01-13",
+   "titulo": "O que você recebe quando contrata uma marca",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Quando você contrata uma marca, o logo é só uma parte da entrega.\n\nAntes dele vêm a escuta e a estratégia. Depois dele, o sistema: aplicações, manual da marca, manual de impressão e o direcionamento com a sua gráfica. E cada escolha chega com o porquê por escrito.\n\nSalva para consultar quando for contratar a sua. Se fizer sentido começar agora, me chama no direct.",
+   "nota": "Card 7: confirme os prazos.",
+   "historico": [],
+   "slides": [
+    "artes/o-que-recebe/01.jpg?v=202612230909",
+    "artes/o-que-recebe/02.jpg?v=202612230909",
+    "artes/o-que-recebe/03.jpg?v=202612230909",
+    "artes/o-que-recebe/04.jpg?v=202612230909",
+    "artes/o-que-recebe/05.jpg?v=202612230909",
+    "artes/o-que-recebe/06.jpg?v=202612230909",
+    "artes/o-que-recebe/07.jpg?v=202612230909",
+    "artes/o-que-recebe/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/o-que-recebe/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "oitoporum",
+   "data": "2027-01-14",
+   "titulo": "OitoporUm",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Oito profissionais para cada cliente. O nome já dizia isso. Faltava a marca dizer também.\n\nNo rebranding do OitoporUm, consultoria contábil e financeira, redesenhei o logo e toda a identidade visual, da papelaria à fachada.\n\nO que o nome da sua empresa conta sobre ela?",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/oitoporum/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/oitoporum/capa.jpg?v=202612230909",
+   "video": "artes/oitoporum/video.mp4"
+  },
+  {
+   "id": "demora",
+   "data": "2027-01-15",
+   "titulo": "Demora porque estamos criando algo único",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Dá para ter um logo hoje mesmo. Uma marca que só poderia ser sua leva mais tempo.\n\nO tempo vai para a conversa, a pesquisa, o rascunho que não serviu e o ajuste fino que quase ninguém nota.\n\nManda para quem está criando uma marca agora.",
+   "nota": "",
+   "historico": [],
+   "slides": [
+    "artes/demora/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/demora/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "octavio",
+   "data": "2027-01-16",
+   "titulo": "Octávio Aravi",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Um O, um A e nenhum clichê de arquitetura.\n\nO Octávio Aravi estava abrindo o próprio escritório e precisava de uma marca que passasse confiança desde o primeiro dia. Das iniciais dele saiu o símbolo. Do símbolo, um padrão que hoje está no manual de projeto, na sacola, na camiseta e no feed.\n\nSeguimos juntos desde 2023. É bonito ver uma marca crescer com o dono.",
+   "nota": "⚠️ Corrigir no vídeo: a embalagem do vinho diz \"expriência\" em vez de \"experiência\". Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/octavio/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/octavio/capa.jpg?v=202612230909",
+   "video": "artes/octavio/video.mp4"
+  },
+  {
+   "id": "perdido",
+   "data": "2027-01-17",
+   "titulo": "Perdido na sua comunicação?",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Referência é ótima para lapidar uma ideia. Para escolher a ideia, você precisa de outra coisa: saber o que a sua marca defende.\n\nAs perguntas deste carrossel são um começo. Responde com calma, sem abrir a aba de reels no meio.\n\nSalva e responde antes do próximo post.",
+   "nota": "",
+   "historico": [],
+   "slides": [
+    "artes/perdido/01.jpg?v=202612230909",
+    "artes/perdido/02.jpg?v=202612230909",
+    "artes/perdido/03.jpg?v=202612230909",
+    "artes/perdido/04.jpg?v=202612230909",
+    "artes/perdido/05.jpg?v=202612230909",
+    "artes/perdido/06.jpg?v=202612230909",
+    "artes/perdido/07.jpg?v=202612230909",
+    "artes/perdido/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/perdido/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "instituto-couto",
+   "data": "2027-01-19",
+   "titulo": "Instituto Couto",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Uma casa de método pede uma marca com método.\n\nNo rebranding do Instituto Couto, cada decisão visual partiu do jeito de trabalhar da casa. O símbolo volta ao centro, nada está ali de enfeite e Brasília aparece no eixo e no azulejo de Athos Bulcão.\n\nDa papelaria ao papel de parede, tudo fala a mesma língua.",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/instituto-couto/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/instituto-couto/capa.jpg?v=202612230909",
+   "video": "artes/instituto-couto/video.mp4"
+  },
+  {
+   "id": "natureza",
+   "data": "2027-01-20",
+   "titulo": "A natureza fez. A gente só copia.",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Antes de existir designer, já existia design.\n\nO bico de uma ave, uma concha, um cupinzeiro, a cor do céu no fim da tarde. Muita coisa que a gente chama de inovação começou com alguém reparando no que já estava ali.\n\nNas marcas que eu crio, a pergunta é parecida: o que já existe na sua história que ninguém parou para olhar?\n\nSalva para o dia em que faltar ideia.",
+   "nota": "O miolo ainda estava em aprovação: confira os fatos antes de publicar.",
+   "historico": [],
+   "slides": [
+    "artes/natureza/01.jpg?v=202612230909",
+    "artes/natureza/02.jpg?v=202612230909",
+    "artes/natureza/03.jpg?v=202612230909",
+    "artes/natureza/04.jpg?v=202612230909",
+    "artes/natureza/05.jpg?v=202612230909",
+    "artes/natureza/06.jpg?v=202612230909",
+    "artes/natureza/07.jpg?v=202612230909"
+   ],
+   "capa": "artes/natureza/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "jcezar",
+   "data": "2027-01-21",
+   "titulo": "JCézar",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Cada empreendimento fala com uma família. A identidade precisa falar com ela também.\n\nPara a JCézar, criei logotipo e identidade do Park Club, da Villa Veneza e da Villa Rubi, além de books de venda. Os books abrem pelo estilo de vida e só depois chegam à planta.\n\nÉ a peça que fica na mão do cliente depois da visita.",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/jcezar/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/jcezar/capa.jpg?v=202612230909",
+   "video": "artes/jcezar/video.mp4"
+  },
+  {
+   "id": "influencer",
+   "data": "2027-01-22",
+   "titulo": "Não sou influencer. Mas quero te influenciar.",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Eu apareço pouco por aqui, e é de propósito. Prefiro mostrar como uma marca é pensada.\n\nSe for para influenciar alguém, que seja a perguntar mais antes de contratar e a contar a própria história, que ninguém copia.\n\nQual conselho sobre marca você queria ter ouvido antes? Me conta, e me segue se quiser continuar essa conversa.",
+   "nota": "O miolo ainda estava em aprovação.",
+   "historico": [],
+   "slides": [
+    "artes/influencer/01.jpg?v=202612230909",
+    "artes/influencer/02.jpg?v=202612230909",
+    "artes/influencer/03.jpg?v=202612230909",
+    "artes/influencer/04.jpg?v=202612230909",
+    "artes/influencer/05.jpg?v=202612230909",
+    "artes/influencer/06.jpg?v=202612230909",
+    "artes/influencer/07.jpg?v=202612230909",
+    "artes/influencer/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/influencer/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "gfa",
+   "data": "2027-01-23",
+   "titulo": "Gomes Figueiredo Arquitetura",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "O escritório já tinha história. Faltava contar.\n\nSão 34 anos de mercado e mais de 4 milhões de m² projetados. No rebranding da Gomes Figueiredo Arquitetura, o sobrenome dos sócios foi para o centro e o GF ganhou formas de arquitetura.\n\nA gestão do Instagram veio junto: hoje é a sócia quem explica projeto, planta e viabilidade no perfil.",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/gfa/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/gfa/capa.jpg?v=202612230909",
+   "video": "artes/gfa/video.mp4"
+  },
+  {
+   "id": "design-ferramenta",
+   "data": "2027-01-24",
+   "titulo": "O design é a ferramenta. A vida me ensina a criar.",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "As melhores ideias que eu tive não nasceram na frente do computador.\n\nVieram de uma viagem, de um museu, de uma conversa sem pretensão. O computador desenha, mas quem escolhe o que vale a pena desenhar é o olhar. E o olhar a gente treina vivendo.\n\nOnde você costuma ter as suas melhores ideias?",
+   "nota": "Collab com o seu perfil pessoal. A legenda ainda repete os cards: um exemplo real seu deixaria melhor.",
+   "historico": [],
+   "slides": [
+    "artes/design-ferramenta/01.jpg?v=202612230909",
+    "artes/design-ferramenta/02.jpg?v=202612230909",
+    "artes/design-ferramenta/03.jpg?v=202612230909",
+    "artes/design-ferramenta/04.jpg?v=202612230909",
+    "artes/design-ferramenta/05.jpg?v=202612230909",
+    "artes/design-ferramenta/06.jpg?v=202612230909",
+    "artes/design-ferramenta/07.jpg?v=202612230909",
+    "artes/design-ferramenta/08.jpg?v=202612230909"
+   ],
+   "capa": "artes/design-ferramenta/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "solar",
+   "data": "2027-01-26",
+   "titulo": "Solar do Riacho",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Para quem compra o primeiro imóvel, a planta é importante. Mas a história começa antes dela.\n\nPor isso, o book do Solar do Riacho abre pela família e pela conquista da casa. A planta, os acabamentos e o passo a passo até as chaves vêm depois.\n\nÉ o material que a equipe comercial usa na venda, no digital e no impresso.",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar.",
+   "historico": [],
+   "slides": [
+    "artes/solar/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/solar/capa.jpg?v=202612230909",
+   "video": "artes/solar/video.mp4"
+  },
+  {
+   "id": "brasilia-reels",
+   "data": "2027-01-28",
+   "titulo": "Brasília Iluminação (reels)",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Uma marca que nasce da cidade e vira luz.\n\nAqui, a identidade da Brasília Iluminação em uso: no cartão, no papel timbrado, no site e no feed. Repara como a mesma forma aparece em tudo, sem precisar repetir o logo.\n\nÉ isso que eu chamo de sistema.",
+   "nota": "⚠️ Conferir no vídeo: por volta de 11 s, o mockup do Instagram mostra uma mulher. Se for a cliente, trocar. Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar. É o reels: o carrossel deste cliente sai antes.",
+   "historico": [],
+   "slides": [
+    "artes/brasilia-reels/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/brasilia-reels/capa.jpg?v=202612230909",
+   "video": "artes/brasilia-reels/video.mp4"
+  },
+  {
+   "id": "moviatto-reels",
+   "data": "2027-01-30",
+   "titulo": "Moviatto (reels)",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Grandes ideias merecem movimento. A marca também.\n\nA identidade da Moviatto fora do papel: na placa, na bolsa, no uniforme e no feed. O mesmo gesto da assinatura aparece em cada peça.\n\nQual aplicação você gostou mais?",
+   "nota": "⚠️ Corrigir no vídeo: a camiseta aparece com \"Grandes ideias merecem movimento\" na frente; o cliente quer no verso. Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar. É o reels: o carrossel deste cliente sai antes.",
+   "historico": [],
+   "slides": [
+    "artes/moviatto-reels/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/moviatto-reels/capa.jpg?v=202612230909",
+   "video": "artes/moviatto-reels/video.mp4"
+  },
+  {
+   "id": "ankraz-reels",
+   "data": "2027-02-02",
+   "titulo": "Ankraz (reels)",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "Uma seta que vai da fachada ao feed.\n\nA marca da Ankraz foi criada do zero, do nome ao símbolo, e acompanha as três linhas da incorporadora: Conquista, Horizonte e Legado.\n\nNaming em parceria com a Aires Paiva Advocacia, que fez a análise de viabilidade no INPI.",
+   "nota": "Caso de cliente. O vídeo sai sem som: a música entra no Instagram, na hora de postar. É o reels: o carrossel deste cliente sai antes.",
+   "historico": [],
+   "slides": [
+    "artes/ankraz-reels/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/ankraz-reels/capa.jpg?v=202612230909",
+   "video": "artes/ankraz-reels/video.mp4"
+  }
+ ],
+ "standby": [
+  {
+   "id": "bastidor",
+   "titulo": "Bastidores: processo criativo",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Em stand-by desde 23/12/2026: ainda não há vídeo pronto. A vaga de 08/01 continua guardada na prévia do feed no Canva.",
+   "historico": [],
+   "slides": [
+    "artes/bastidor/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/bastidor/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "como-cria-marca",
+   "titulo": "Como a gente cria uma marca",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Em stand-by desde 23/12/2026: ainda não há vídeo pronto. A vaga de 10/01 continua guardada na prévia do feed no Canva.",
+   "historico": [],
+   "slides": [
+    "artes/como-cria-marca/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/como-cria-marca/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-2_03",
+   "titulo": "Isso é um logo",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-2_03/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-2_03/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-2_09",
+   "titulo": "Se a sua marca fosse uma pessoa",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-2_09/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-2_09/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-2_11",
+   "titulo": "O começo de tudo",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-2_11/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-2_11/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-3_03",
+   "titulo": "O conteúdo que a IA não faz",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-3_03/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-3_03/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-3_05",
+   "titulo": "O que eu deixei para trás",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-3_05/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-3_05/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-3_10",
+   "titulo": "Do traço à marca",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-3_10/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-3_10/capa.jpg?v=202612230909"
+  },
+  {
+   "id": "sb-3_11",
+   "titulo": "Por que estou fazendo o meu rebranding",
+   "tipo": "post",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 1,
+   "legenda": "",
+   "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
+   "historico": [],
+   "slides": [
+    "artes/sb-3_11/01.jpg?v=202612230909"
+   ],
+   "capa": "artes/sb-3_11/capa.jpg?v=202612230909"
+  }
+ ],
+ "no_ar": [
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZnD86sRe8B/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/01.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/amarianaluz/reel/DZ8kHUhPzHs/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/02.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZnDW4lRVCp/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/03.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/amarianaluz/reel/DaNtrlLxcsw/",
+   "tipo": "reels",
+   "fixado": false,
+   "capa": "artes/no-ar/04.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZnDx6PxXnM/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/05.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZoNpi_DO-_/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/06.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZoN0hpjPme/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/07.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZoNT2xjLbo/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/08.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZoNdbRDF2U/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/09.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZoOBPEjIIX/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/10.jpg?v=202612230909"
+  },
+  {
+   "link": "https://www.instagram.com/studioluz.brand/p/DZoPH3fjHu8/",
+   "tipo": "post",
+   "fixado": false,
+   "capa": "artes/no-ar/11.jpg?v=202612230909"
+  }
+ ],
+ "respostas": []
+}

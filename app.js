@@ -141,8 +141,8 @@ function montarDestaques() {
 function quadroPost(p) {
   const st = statusDe(p);
   const ag = agendaDe(p), mudou = ag && (ag.tipo === 'data' || ag.tipo === 'puxar');
-  const rotulo = ehDestaque(p) ? 'destaque · ' + p.nome : (p.fixado ? '📌 ' : '') + (dataDe(p) ? (mudou ? '→ ' : '') + dataCurta(dataDe(p)) + ' ' : '') + (p.tipo === 'reels' && p.quem === 'mari' ? 'reels' : QUEM[p.quem]);
-  const org = { 'data-post': ehDeOrdem(p) ? p.id : null, 'data-sufixo': p.tipo === 'reels' && p.quem === 'mari' ? 'reels' : QUEM[p.quem] };
+  const rotulo = ehDestaque(p) ? 'destaque · ' + p.nome : (p.fixado ? '📌 ' : '') + (dataDe(p) ? (mudou ? '→ ' : '') + dataCurta(dataDe(p)) + ' ' : '') + (p.tipo === 'stories' ? 'stories ' + CLIENTE : p.tipo === 'reels' && p.quem === 'mari' ? 'reels' : QUEM[p.quem]);
+  const org = { 'data-post': ehDeOrdem(p) ? p.id : null, 'data-sufixo': p.tipo === 'stories' ? 'stories ' + CLIENTE : p.tipo === 'reels' && p.quem === 'mari' ? 'reels' : QUEM[p.quem] };
   const aqui = p.link ? { class: 'quadro', href: p.link, target: '_blank', rel: 'noopener' } : { class: 'quadro', onclick: () => abrir(p.id) };
   return el(p.link ? 'a' : 'button', { ...aqui, ...org, 'aria-label': p.titulo + ', ' + NOMES[st] },
     el('img', { src: p.capa, alt: '', loading: 'lazy', draggable: 'false' }),
@@ -268,7 +268,7 @@ function fechar() {
 }
 function carrossel(p) {
   const midias = p.video ? [el('video', { src: p.video, poster: p.capa, controls: true, playsinline: true, preload: 'metadata' })]
-    : p.slides.map((s, i) => el('img', { src: s, class: p.tipo === 'reels' || ehDestaque(p) ? 'vertical' : null, alt: p.tipo === 'reels' ? 'Capa do reels' : ehDestaque(p) ? (i ? 'Story ' + i : 'Capa do destaque') : 'Slide ' + (i + 1), loading: i ? 'lazy' : 'eager' }));
+    : p.slides.map((s, i) => el('img', { src: s, class: p.tipo === 'reels' || p.tipo === 'stories' || ehDestaque(p) ? 'vertical' : null, alt: p.tipo === 'reels' ? 'Capa do reels' : ehDestaque(p) ? (i ? 'Story ' + i : 'Capa do destaque') : 'Slide ' + (i + 1), loading: i ? 'lazy' : 'eager' }));
   const trilho = el('div', { class: 'trilho' }, midias);
   const n = midias.length, contador = el('span', { class: 'contador' }, '1/' + n);
   const pontos = el('div', { class: 'pontos' }, midias.map((_, i) => el('i', { class: i ? '' : 'atual' })));
@@ -360,7 +360,7 @@ function redesenhar() {  // redesenha mantendo o slide da tela e a rolagem da fo
 
 function desenhar() {
   const p = aberto, st = statusDe(p), minhas = acoesDe(p.id);
-  const doCliente = p.quem === 'cliente';
+  const doCliente = p.quem !== 'mari';  // qualquer chave de QUEM que não seja a Mari é o cliente
   const escolhida = minhas.filter((a) => a.tipo === 'opcao').pop();
   const oficiais = minhas.filter((a) => a.tipo === 'roteiro_oficial');
   const corpo = [...carrossel(p), blocoTextos(p)];
@@ -369,20 +369,21 @@ function desenhar() {
     el('div', { class: 'estado' },
       el('span', { class: 'pilula' }, el('i', { class: 'ponto s-' + st }), NOMES[st]),
       el('span', { class: 'pilula' }, 'versão ' + p.versao),
-      el('span', { class: 'pilula' }, p.quem === 'mari' ? 'StudioLuz' : 'você grava, a Mari edita'),
+      el('span', { class: 'pilula' }, p.quem === 'mari' ? 'StudioLuz' : p.tipo === 'stories' ? 'você posta, ideia da Mari' : 'você grava, a Mari edita'),
       doCliente && oficiais.length > 0 && el('span', { class: 'pilula ok' }, '🎙 roteiro oficial enviado')),
     p.nota && el('div', { class: 'nota' }, p.nota),
     ehDestaque(p) && el('p', { class: 'dica' }, 'Arraste para ver a capa e cada story deste destaque. Aprove o destaque inteiro ou peça ajuste num story específico.'),
-    doCliente && !p.video && el('p', { class: 'dica' }, 'Aqui você aprova a CAPA e o ROTEIRO PRÉVIO deste reels. Depois, mande o roteiro oficial por áudio, do jeito que vai falar.'),
+    p.tipo === 'stories' && el('p', { class: 'dica' }, 'É só uma ideia de texto para os seus stories. Aprove, peça ajuste ou mande por áudio como pretende falar.'),
+    doCliente && p.tipo !== 'stories' && !p.video && el('p', { class: 'dica' }, 'Aqui você aprova a CAPA e o ROTEIRO PRÉVIO deste reels. Depois, mande o roteiro oficial por áudio, do jeito que vai falar.'),
     el('div', { class: 'acoes' },
-      el('button', { class: 'botao primario', disabled: st === 'aprovado', onclick: aprovar }, st === 'aprovado' ? 'Aprovado ✓' : ehDestaque(p) ? 'Aprovar o destaque' : doCliente && !p.video ? 'Aprovar capa e roteiro' : 'Aprovar versão ' + p.versao),
+      el('button', { class: 'botao primario', disabled: st === 'aprovado', onclick: aprovar }, st === 'aprovado' ? 'Aprovado ✓' : ehDestaque(p) ? 'Aprovar o destaque' : p.tipo === 'stories' ? 'Aprovar a ideia' : doCliente && !p.video ? 'Aprovar capa e roteiro' : 'Aprovar versão ' + p.versao),
       el('button', { class: 'botao', onclick: () => alternarForm(true, 'ajuste') }, 'Pedir ajuste'),
       p.video && el('button', { class: 'botao', onclick: ajusteNoMomento }, '⏸ Pedir ajuste neste momento')),
     p.drive && el('div', { class: 'acoes' }, el('a', { class: 'botao', href: p.drive, target: '_blank', rel: 'noopener' }, 'Ver / baixar o original (Drive)')),
     p.video && el('p', { class: 'dica' }, 'Para pedir ajuste num ponto do vídeo: pause nele e toque em "Pedir ajuste neste momento". Este vídeo é uma versão leve, só para aprovar.'),
     ''));
 
-  if (doCliente && p.roteiro) corpo.push(el('div', { class: 'bloco' }, el('h3', {}, 'Roteiro prévio (ideia da Mari)'),
+  if (doCliente && p.roteiro) corpo.push(el('div', { class: 'bloco' }, el('h3', {}, p.tipo === 'stories' ? 'Texto de cada story (ideia da Mari)' : 'Roteiro prévio (ideia da Mari)'),
     el('div', { class: 'roteiro' }, p.roteiro),
     el('p', { class: 'dica' }, 'É um ponto de partida. Fale com as suas palavras: grave o roteiro oficial ou diga o que mudar.'),
     el('div', { class: 'acoes' },
@@ -464,7 +465,7 @@ function textoDa(a) {
   if (a.tipo === 'standby') return 'Pediu para deixar em stand-by.';
   if (a.tipo === 'feed') return 'Pediu para voltar ao feed.';
   const rot = a.tipo === 'roteiro_oficial' ? 'Roteiro oficial:' : a.tipo === 'ajuste_roteiro' ? 'Ajuste no roteiro:' : a.alvo && 'Ajuste na ' + (a.alvo === 'os dois' ? 'capa e no roteiro' : a.alvo) + ':';
-  return [rot, a.momento != null && fmtT(a.momento) + ':', a.slide && (String(a.id).startsWith('dest-') ? (a.slide === '1' ? 'Capa:' : 'Story ' + (a.slide - 1) + ':') : 'Slide ' + a.slide + ':'), a.texto, a.audio && '🎙 áudio de ' + a.audio + ' s', a.ref && 'Referência: ' + a.ref, a.fundo && 'Foto de fundo: ' + a.fundo].filter(Boolean).join(' ');
+  return [rot, a.momento != null && fmtT(a.momento) + ':', a.slide && (String(a.id).startsWith('dest-') ? (a.slide === '1' ? 'Capa:' : 'Story ' + (a.slide - 1) + ':') : 'Slide ' + a.slide + ':'), a.texto, a.audio && '🎙 áudio de ' + a.audio + ' s' + (transcricaoDe(a) ? ' (transcrição: "' + transcricaoDe(a) + '")' : ''), a.ref && 'Referência: ' + a.ref, a.fundo && 'Foto de fundo: ' + a.fundo].filter(Boolean).join(' ');
 }
 const base = (tipo, extra = {}) => ({ id: aberto.id, tipo, versao: aberto.versao, quando: agora(), ...extra });
 async function aprovar() { const a = await gravar(base('aprovar')); desenhar(); avisar('Versão ' + aberto.versao + ' aprovada.', a); }
@@ -510,7 +511,7 @@ function enviarAjuste() {
   const mt = v('#f-momento'), mom = mt ? lerT(mt) : null;
   if (mt && mom == null) return avisar('Escreva o momento assim: 0:07.');
   const modo = alternarForm.modo || 'ajuste', tipo = modo === 'oficial' ? 'roteiro_oficial' : modo === 'roteiro' ? 'ajuste_roteiro' : 'ajuste';
-  const acao = base(tipo, { slide: v('#f-slide'), alvo: v('#f-alvo'), momento: mom, quadro: mom != null ? (alternarForm.quadro || '') : '', texto: v('#f-texto'), ref: v('#f-ref'), fundo: v('#f-fundo'), audio: gravacao && gravacao.pronto ? gravacao.segundos : 0 });
+  const acao = base(tipo, { slide: v('#f-slide'), alvo: v('#f-alvo'), momento: mom, quadro: mom != null ? (alternarForm.quadro || '') : '', texto: v('#f-texto'), ref: v('#f-ref'), fundo: v('#f-fundo'), audio: gravacao && gravacao.pronto ? gravacao.segundos : 0, transcricao: gravacao && gravacao.pronto ? (gravacao.transcricao || '').trim() : '' });
   if (!acao.texto && !acao.audio && !acao.ref && !acao.fundo) return avisar(modo === 'oficial' ? 'Grave um áudio ou cole o roteiro.' : 'Escreva, grave um áudio ou cole um link.');
   const blob = gravacao && gravacao.pronto ? gravacao.blob : null;
   gravar(acao, { audioBlob: blob, quadroB64: acao.quadro }); alternarForm.quadro = ''; alternarForm.aberto = false; pararGravacao(true); desenhar();
@@ -518,46 +519,69 @@ function enviarAjuste() {
 }
 
 /* ---------- chat (ideias, dúvidas e sugestões) ----------
-   O cliente escreve; a Mari responde no conteudo.json, em "respostas": [{"para": "<uid da mensagem>", "texto": "...", "quando": "19/12"}].
+   Todos escrevem pelo próprio app (o nome vem da tela de entrada). "respostas" no conteudo.json ainda aparece, como mensagem da Mari.
    Mensagens antigas das abas Ideias (id 'ideias') e Dúvidas (id 'duvidas') aparecem aqui também. */
 const CATEGORIAS = [['ideia', '💡 Ideia'], ['duvida', '❓ Dúvida'], ['sugestao', '✨ Sugestão'], ['gostei', '❤️ Post que gostei']];
-const RESPOSTA_BOT = { ideia: 'Anotado! Se for uma referência, conta o que você quer aproveitar dela. A resposta aparece por aqui.',
-  duvida: 'Recebido. A resposta entra nesta conversa.',
-  sugestao: 'Obrigada pela sugestão! A resposta aparece por aqui.',
-  gostei: 'Que bom! Conta o que você gostou nesse post, assim a gente aproveita no seu perfil.' };
-let categoria = 'ideia';
+let categoria = '';  // nenhuma marcada; tocar de novo desmarca
 function linkar(txt) {
   const partes = String(txt || '').split(/(https?:\/\/\S+)/g);
   return partes.map((x) => (/^https?:\/\//.test(x) ? el('a', { href: x, target: '_blank', rel: 'noopener' }, x) : x));
 }
 const bolhaBot = (...c) => el('div', { class: 'bolha bot' }, ...c);
 const respostaDa = (uid) => (D.respostas || []).find((r) => r.para === uid);
-function catDa(a) { return a.categoria || (a.tipo === 'duvida' ? 'duvida' : a.resposta === 'gostei' ? 'gostei' : 'ideia'); }
+function catDa(a) { if (a.id === 'chat') return a.categoria || ''; return a.tipo === 'duvida' ? 'duvida' : a.resposta === 'gostei' ? 'gostei' : 'ideia'; }
+/* conversa entre as pessoas: as minhas à direita com tiques, as dos outros à esquerda com o nome.
+   ✓ = só neste aparelho (ainda enviando) · ✓✓ cinza = enviada · ✓✓ azul = alguém respondeu depois */
+/* transcrição do áudio: vem do navegador (campo transcricao) ou do script transcrever_audios.py (ação id 'transcricao', campo para) */
+function transcricaoDe(a) {
+  if (!a || !a.audio) return '';
+  if (a.transcricao) return a.transcricao;
+  const t = ler().filter((x) => x.id === 'transcricao' && x.para === a.uid).pop() || ((D && D.transcricoes) || []).find((x) => x.para === a.uid);
+  return t ? t.texto : '';
+}
+const momentoDe = (a) => { const n = parseInt(String(a.uid || '').slice(0, -4), 36); return isNaN(n) ? 0 : n; };
+const souEu = (quem) => quem === (NOME || CLIENTE);
 function chatView() {
   const ac = ler().filter((a) => a.id === 'chat' || (a.id === 'duvidas' && a.tipo === 'duvida') || (a.id === 'ideias' && ['ideia', 'ideia_explica'].includes(a.tipo)));
-  const msgs = [bolhaBot('Oi' + (NOME ? ', ' + NOME : '') + '! Aqui é o nosso chat: mande ideias, dúvidas, sugestões ou um post que você gostou. Pode ser texto, link ou áudio. A resposta aparece por aqui.')];
-  for (const a of ac) {
-    const cat = catDa(a), rot = (CATEGORIAS.find(([k]) => k === cat) || CATEGORIAS[0])[1];
-    msgs.push(el('div', { class: 'bolha eu' }, el('div', { class: 'sobre' }, autorDe(a) + ' · ' + rot + (a.post ? ' · sobre: ' + ((achar(a.post) || {}).titulo || a.post) : '')),
-      ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null,
-      el('span', { class: 'quando' }, a.quando, ' · ', el('a', { href: '#', class: 'link-desfazer', onclick: (e) => { e.preventDefault(); desfazer(a); } }, 'apagar'))));
-    const r = respostaDa(a.uid);
-    msgs.push(r ? bolhaBot(el('b', {}, 'StudioLuz: '), ...linkar(r.texto), el('span', { class: 'quando' }, r.quando || '')) : bolhaBot(RESPOSTA_BOT[cat] || RESPOSTA_BOT.ideia));
+  const linhas = ac.map((a) => ({ a, quem: autorDe(a), t: momentoDe(a) }));
+  for (const r of D.respostas || []) {  // respostas antigas escritas no conteudo.json
+    const pai = linhas.find((l) => l.a.uid === r.para);
+    linhas.push({ a: { texto: r.texto, quando: r.quando || '', uid: '' }, quem: r.quem || 'StudioLuz', t: pai ? pai.t + 1 : 0, fixa: true });
   }
+  linhas.sort((x, y) => x.t - y.t);
+  const msgs = linhas.map((l, i) => {
+    const a = l.a, minha = souEu(l.quem), cat = l.fixa ? null : catDa(a);
+    const rot = cat ? ((CATEGORIAS.find(([k]) => k === cat) || [])[1] || '') : '';
+    const respondida = linhas.slice(i + 1).some((o) => o.quem !== l.quem);
+    const tique = minha && !l.fixa && el('span', { class: 'tique' + (respondida ? ' lida' : ''), title: a.local ? 'enviando' : respondida ? 'respondida' : 'enviada' }, a.local ? '✓' : '✓✓');
+    const cab = [minha ? '' : l.quem, rot, a.post ? 'sobre: ' + ((achar(a.post) || {}).titulo || a.post) : ''].filter(Boolean).join(' · ');
+    return el('div', { class: 'bolha ' + (minha ? 'eu' : 'outro') }, cab && el('div', { class: 'sobre' }, cab),
+      ...linkar(a.texto), a.audio ? el('div', {}, '🎙 áudio de ' + a.audio + ' s') : null,
+      el('span', { class: 'quando' }, a.quando, minha && !l.fixa ? [' · ', el('a', { href: '#', class: 'link-desfazer', onclick: (e) => { e.preventDefault(); desfazer(a); } }, 'apagar')] : null, tique ? [' ', tique] : null));
+  });
+  let esperando = false;
+  for (let i = msgs.length - 1; i >= 0; i--) {
+    const l = linhas[i], tr = transcricaoDe(l.a);
+    const lado = souEu(l.quem) ? 'eu' : 'outro';
+    if (tr) msgs.splice(i + 1, 0, el('div', { class: 'bolha transcricao ' + lado }, el('div', { class: 'sobre' }, '📝 Transcrição do áudio'), tr));
+    else if (l.a.audio && ENVIO_URL && Date.now() - l.t < 3 * 60000) { esperando = true; msgs.splice(i + 1, 0, el('div', { class: 'bolha transcricao ' + lado }, '📝 transcrevendo…')); }
+  }
+  clearTimeout(chatView.t); if (esperando) chatView.t = setTimeout(carregarRemotas, 5000);
+  if (!msgs.length) msgs.push(el('p', { class: 'chat-vazio' }, 'Nenhuma mensagem ainda.'));
   const opcoes = [...todos().filter((p) => lugarDe(p) === 'feed').sort((x, y) => (dataDe(x) || '').localeCompare(dataDe(y) || '')), ...destaques()];
   const comp = el('div', { class: 'composer' },
-    el('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'Tipo de mensagem' }, CATEGORIAS.map(([k, r]) => el('button', { class: 'chip' + (k === categoria ? ' ativa' : ''), role: 'radio', 'aria-checked': String(k === categoria), onclick: (ev) => { categoria = k; const alvo = ev.currentTarget; document.querySelectorAll('.chip').forEach((x) => { const on = x === alvo; x.classList.toggle('ativa', on); x.setAttribute('aria-checked', String(on)); }); } }, r))),
+    el('p', { class: 'dica', style: 'margin:0' }, 'Marcar o tipo é opcional (toque de novo para desmarcar):'), el('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'Tipo de mensagem (opcional)' }, CATEGORIAS.map(([k, r]) => el('button', { class: 'chip' + (k === categoria ? ' ativa' : ''), role: 'radio', 'aria-checked': String(k === categoria), onclick: (ev) => { categoria = categoria === k ? '' : k; document.querySelectorAll('.chip').forEach((x) => { const on = x.dataset.cat === categoria; x.classList.toggle('ativa', on); x.setAttribute('aria-checked', String(on)); }); }, 'data-cat': k }, r))),
     el('select', { id: 'c-post' }, el('option', { value: '' }, 'Sobre um post ou destaque? (opcional)'), opcoes.map((p) => el('option', { value: p.id }, ehDestaque(p) ? 'Destaque · ' + p.nome : dataCurta(dataDe(p)) + ' · ' + p.titulo))),
     el('textarea', { id: 'c-texto', placeholder: 'Escreva, cole um link ou grave um áudio' }),
     el('div', { class: 'linha' }, el('button', { class: 'gravar', id: 'c-gravar', onclick: alternarGravacao }, '🎙 Gravar áudio'), el('span', { id: 'c-tempo', class: 'dica' }),
       el('button', { class: 'enviar', onclick: enviarChat }, 'Enviar')));
-  setTimeout(() => { const t = document.querySelector('#grade .bolha:last-of-type'); if (t && aba === 'chat' && ac.length) t.scrollIntoView({ block: 'nearest' }); }, 0);
+  setTimeout(() => { const t = document.querySelector('#grade .bolha:last-of-type'); if (t && aba === 'chat' && linhas.length) t.scrollIntoView({ block: 'nearest' }); }, 0);
   return [el('div', { class: 'chat' }, msgs), comp];
 }
 function enviarChat() {
   const texto = $('#c-texto').value.trim(), blob = gravacao && gravacao.pronto ? gravacao.blob : null, seg = blob ? gravacao.segundos : 0;
   if (!texto && !blob) return avisar('Escreva, cole um link ou grave um áudio.');
-  gravar({ id: 'chat', tipo: 'chat', categoria, versao: 0, quando: agora(), post: $('#c-post').value, texto, audio: seg }, { audioBlob: blob });
+  gravar({ id: 'chat', tipo: 'chat', categoria, versao: 0, quando: agora(), post: $('#c-post').value, texto, audio: seg, transcricao: blob ? (gravacao.transcricao || '').trim() : '' }, { audioBlob: blob });
   pararGravacao(true); montarGrade(); avisar('Mensagem enviada.');
 }
 
@@ -582,6 +606,15 @@ async function alternarGravacao(ev) {
     b.parentNode.append(el('audio', { controls: true, src: URL.createObjectURL(g.blob) }));
   };
   rec.start();
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition, ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (SR && !ios) {
+    try {
+      const voz = new SR(); voz.lang = 'pt-BR'; voz.continuous = true; voz.interimResults = false; g.transcricao = '';
+      voz.onresult = (e) => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) g.transcricao += e.results[i][0].transcript + ' '; };
+      voz.onend = () => { if (g.rec.state === 'recording') { try { voz.start(); } catch {} } };
+      voz.start(); g.voz = voz;
+    } catch { /* sem transcrição no navegador: o script do computador transcreve depois */ }
+  }
   $('#' + pf + 'gravar').classList.add('gravando'); $('#' + pf + 'gravar').textContent = '■ Parar';
   g.relogio = setInterval(() => { const t = $('#' + pf + 'tempo'); if (t) t.textContent = Math.round((Date.now() - inicio) / 1000) + ' s'; }, 500);
 }
@@ -589,6 +622,7 @@ function pararGravacao(descartar) {
   if (!gravacao) return;
   gravacao.descartar = descartar;
   if (gravacao.rec && gravacao.rec.state === 'recording') gravacao.rec.stop();
+  if (gravacao.voz) { try { gravacao.voz.stop(); } catch {} }
   if (descartar) gravacao = null;
 }
 

@@ -14,7 +14,7 @@
   ],
   "link": "www.studioluzbrand.com",
   "destaques": [],
-  "avatar": "artes/perfil/avatar.jpg?v=202612292330"
+  "avatar": "artes/perfil/avatar.jpg?v=202612292357"
  },
  "destaques": [],
  "posts": [
@@ -25,15 +25,22 @@
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 1,
+   "versao": 2,
    "legenda": "Três perguntas pra fazer pra sua marca antes de virar o ano. Se alguma travou, é por ela que a gente começa.\nQual foi a mais difícil de responder?",
    "nota": "",
-   "historico": [],
-   "slides": [
-    "artes/3-perguntas/01.jpg?v=202612292330"
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
+    }
    ],
-   "capa": "artes/3-perguntas/capa.jpg?v=202612292330",
-   "video": "artes/3-perguntas/video.mp4?v=202612292330"
+   "slides": [
+    "artes/3-perguntas/01.jpg?v=202612292357"
+   ],
+   "capa": "artes/3-perguntas/capa.jpg?v=202612292357",
+   "video": "artes/3-perguntas/video.mp4?v=202612292357"
   },
   {
    "id": "brasilia-carrossel",
@@ -54,16 +61,16 @@
     }
    ],
    "slides": [
-    "artes/brasilia-carrossel/01.jpg?v=202612292330",
-    "artes/brasilia-carrossel/02.jpg?v=202612292330",
-    "artes/brasilia-carrossel/03.jpg?v=202612292330",
-    "artes/brasilia-carrossel/04.jpg?v=202612292330",
-    "artes/brasilia-carrossel/05.jpg?v=202612292330",
-    "artes/brasilia-carrossel/06.jpg?v=202612292330",
-    "artes/brasilia-carrossel/07.jpg?v=202612292330",
-    "artes/brasilia-carrossel/08.jpg?v=202612292330"
+    "artes/brasilia-carrossel/01.jpg?v=202612292357",
+    "artes/brasilia-carrossel/02.jpg?v=202612292357",
+    "artes/brasilia-carrossel/03.jpg?v=202612292357",
+    "artes/brasilia-carrossel/04.jpg?v=202612292357",
+    "artes/brasilia-carrossel/05.jpg?v=202612292357",
+    "artes/brasilia-carrossel/06.jpg?v=202612292357",
+    "artes/brasilia-carrossel/07.jpg?v=202612292357",
+    "artes/brasilia-carrossel/08.jpg?v=202612292357"
    ],
-   "capa": "artes/brasilia-carrossel/capa.jpg?v=202612292330"
+   "capa": "artes/brasilia-carrossel/capa.jpg?v=202612292357"
   },
   {
    "id": "6-anos",
@@ -90,16 +97,16 @@
     }
    ],
    "slides": [
-    "artes/6-anos/01.jpg?v=202612292330",
-    "artes/6-anos/02.jpg?v=202612292330",
-    "artes/6-anos/03.jpg?v=202612292330",
-    "artes/6-anos/04.jpg?v=202612292330",
-    "artes/6-anos/05.jpg?v=202612292330",
-    "artes/6-anos/06.jpg?v=202612292330",
-    "artes/6-anos/07.jpg?v=202612292330",
-    "artes/6-anos/08.jpg?v=202612292330"
+    "artes/6-anos/01.jpg?v=202612292357",
+    "artes/6-anos/02.jpg?v=202612292357",
+    "artes/6-anos/03.jpg?v=202612292357",
+    "artes/6-anos/04.jpg?v=202612292357",
+    "artes/6-anos/05.jpg?v=202612292357",
+    "artes/6-anos/06.jpg?v=202612292357",
+    "artes/6-anos/07.jpg?v=202612292357",
+    "artes/6-anos/08.jpg?v=202612292357"
    ],
-   "capa": "artes/6-anos/capa.jpg?v=202612292330"
+   "capa": "artes/6-anos/capa.jpg?v=202612292357"
   },
   {
    "id": "ankraz-carrossel",
@@ -132,16 +139,16 @@
     }
    ],
    "slides": [
-    "artes/ankraz-carrossel/01.jpg?v=202612292330",
-    "artes/ankraz-carrossel/02.jpg?v=202612292330",
-    "artes/ankraz-carrossel/03.jpg?v=202612292330",
-    "artes/ankraz-carrossel/04.jpg?v=202612292330",
-    "artes/ankraz-carrossel/05.jpg?v=202612292330",
-    "artes/ankraz-carrossel/06.jpg?v=202612292330",
-    "artes/ankraz-carrossel/07.jpg?v=202612292330",
-    "artes/ankraz-carrossel/08.jpg?v=202612292330"
+    "artes/ankraz-carrossel/01.jpg?v=202612292357",
+    "artes/ankraz-carrossel/02.jpg?v=202612292357",
+    "artes/ankraz-carrossel/03.jpg?v=202612292357",
+    "artes/ankraz-carrossel/04.jpg?v=202612292357",
+    "artes/ankraz-carrossel/05.jpg?v=202612292357",
+    "artes/ankraz-carrossel/06.jpg?v=202612292357",
+    "artes/ankraz-carrossel/07.jpg?v=202612292357",
+    "artes/ankraz-carrossel/08.jpg?v=202612292357"
    ],
-   "capa": "artes/ankraz-carrossel/capa.jpg?v=202612292330"
+   "capa": "artes/ankraz-carrossel/capa.jpg?v=202612292357"
   },
   {
    "id": "obrigada-2026",
@@ -150,15 +157,22 @@
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 1,
+   "versao": 2,
    "legenda": "Esse ano foi feito de marcas que saíram do papel e de clientes que decidiram junto comigo. Obrigada a cada um que confiou, e a você que acompanha por aqui.\nAté 2027.",
    "nota": "",
-   "historico": [],
-   "slides": [
-    "artes/obrigada-2026/01.jpg?v=202612292330"
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
+    }
    ],
-   "capa": "artes/obrigada-2026/capa.jpg?v=202612292330",
-   "video": "artes/obrigada-2026/video.mp4?v=202612292330"
+   "slides": [
+    "artes/obrigada-2026/01.jpg?v=202612292357"
+   ],
+   "capa": "artes/obrigada-2026/capa.jpg?v=202612292357",
+   "video": "artes/obrigada-2026/video.mp4?v=202612292357"
   },
   {
    "id": "sife",
@@ -167,7 +181,7 @@
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 3,
+   "versao": 4,
    "legenda": "Trocar o nome seria jogar fora um ativo.\n\nA Sife Arquitetura já tinha um nome registrado e reconhecido. A imagem é que tinha ficado para trás. Mantive o nome e redesenhei o resto: o logotipo, a paleta e o padrão, que agora vão do cartão à caixa de entrega do projeto.\n\nVocê manteria o nome da sua empresa se fosse refazer a marca hoje?",
    "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
    "historico": [
@@ -182,30 +196,19 @@
      "quando": "28/12",
      "quem": "Mari",
      "texto": "Três opções novas de capa para você escolher."
+    },
+    {
+     "versao": 4,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari. Entra no lugar das três opções."
     }
    ],
    "slides": [
-    "artes/sife/01.jpg?v=202612292330"
+    "artes/sife/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sife/capa.jpg?v=202612292330",
-   "video": "artes/sife/video.mp4?v=202612292330",
-   "opcoes": {
-    "pergunta": "Qual capa você prefere?",
-    "itens": [
-     {
-      "rotulo": "Logo no vidro",
-      "img": "artes/sife/opcao-a.jpg?v=202612292330"
-     },
-     {
-      "rotulo": "Logo na recepção",
-      "img": "artes/sife/opcao-b.jpg?v=202612292330"
-     },
-     {
-      "rotulo": "Desenho da logo",
-      "img": "artes/sife/opcao-c.jpg?v=202612292330"
-     }
-    ]
-   }
+   "capa": "artes/sife/capa.jpg?v=202612292357",
+   "video": "artes/sife/video.mp4?v=202612292357"
   },
   {
    "id": "4-etapas",
@@ -214,15 +217,22 @@
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 1,
+   "versao": 2,
    "legenda": "Toda marca que eu crio passa por quatro etapas, sempre na mesma ordem: escutar, estratégia, desenho e sistema.\n\nNeste vídeo, mostro cada uma no rebranding do Instituto Couto. Lá, o ponto de partida foi entender o método da casa. O símbolo veio depois, como consequência.\n\nQual dessas etapas você acha que mais gente pula?",
    "nota": "",
-   "historico": [],
-   "slides": [
-    "artes/4-etapas/01.jpg?v=202612292330"
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
+    }
    ],
-   "capa": "artes/4-etapas/capa.jpg?v=202612292330",
-   "video": "artes/4-etapas/video.mp4?v=202612292330"
+   "slides": [
+    "artes/4-etapas/01.jpg?v=202612292357"
+   ],
+   "capa": "artes/4-etapas/capa.jpg?v=202612292357",
+   "video": "artes/4-etapas/video.mp4?v=202612292357"
   },
   {
    "id": "moviatto-carrossel",
@@ -249,16 +259,16 @@
     }
    ],
    "slides": [
-    "artes/moviatto-carrossel/01.jpg?v=202612292330",
-    "artes/moviatto-carrossel/02.jpg?v=202612292330",
-    "artes/moviatto-carrossel/03.jpg?v=202612292330",
-    "artes/moviatto-carrossel/04.jpg?v=202612292330",
-    "artes/moviatto-carrossel/05.jpg?v=202612292330",
-    "artes/moviatto-carrossel/06.jpg?v=202612292330",
-    "artes/moviatto-carrossel/07.jpg?v=202612292330",
-    "artes/moviatto-carrossel/08.jpg?v=202612292330"
+    "artes/moviatto-carrossel/01.jpg?v=202612292357",
+    "artes/moviatto-carrossel/02.jpg?v=202612292357",
+    "artes/moviatto-carrossel/03.jpg?v=202612292357",
+    "artes/moviatto-carrossel/04.jpg?v=202612292357",
+    "artes/moviatto-carrossel/05.jpg?v=202612292357",
+    "artes/moviatto-carrossel/06.jpg?v=202612292357",
+    "artes/moviatto-carrossel/07.jpg?v=202612292357",
+    "artes/moviatto-carrossel/08.jpg?v=202612292357"
    ],
-   "capa": "artes/moviatto-carrossel/capa.jpg?v=202612292330"
+   "capa": "artes/moviatto-carrossel/capa.jpg?v=202612292357"
   },
   {
    "id": "criacao-gestao",
@@ -309,24 +319,24 @@
     }
    ],
    "slides": [
-    "artes/criacao-gestao/01.jpg?v=202612292330",
-    "artes/criacao-gestao/02.jpg?v=202612292330",
-    "artes/criacao-gestao/03.jpg?v=202612292330",
-    "artes/criacao-gestao/04.jpg?v=202612292330",
-    "artes/criacao-gestao/05.jpg?v=202612292330",
-    "artes/criacao-gestao/06.jpg?v=202612292330",
-    "artes/criacao-gestao/07.jpg?v=202612292330",
-    "artes/criacao-gestao/08.jpg?v=202612292330",
-    "artes/criacao-gestao/09.jpg?v=202612292330",
-    "artes/criacao-gestao/10.jpg?v=202612292330",
-    "artes/criacao-gestao/11.jpg?v=202612292330",
-    "artes/criacao-gestao/12.jpg?v=202612292330",
-    "artes/criacao-gestao/13.jpg?v=202612292330",
-    "artes/criacao-gestao/14.jpg?v=202612292330",
-    "artes/criacao-gestao/15.jpg?v=202612292330",
-    "artes/criacao-gestao/16.jpg?v=202612292330"
+    "artes/criacao-gestao/01.jpg?v=202612292357",
+    "artes/criacao-gestao/02.jpg?v=202612292357",
+    "artes/criacao-gestao/03.jpg?v=202612292357",
+    "artes/criacao-gestao/04.jpg?v=202612292357",
+    "artes/criacao-gestao/05.jpg?v=202612292357",
+    "artes/criacao-gestao/06.jpg?v=202612292357",
+    "artes/criacao-gestao/07.jpg?v=202612292357",
+    "artes/criacao-gestao/08.jpg?v=202612292357",
+    "artes/criacao-gestao/09.jpg?v=202612292357",
+    "artes/criacao-gestao/10.jpg?v=202612292357",
+    "artes/criacao-gestao/11.jpg?v=202612292357",
+    "artes/criacao-gestao/12.jpg?v=202612292357",
+    "artes/criacao-gestao/13.jpg?v=202612292357",
+    "artes/criacao-gestao/14.jpg?v=202612292357",
+    "artes/criacao-gestao/15.jpg?v=202612292357",
+    "artes/criacao-gestao/16.jpg?v=202612292357"
    ],
-   "capa": "artes/criacao-gestao/capa.jpg?v=202612292330"
+   "capa": "artes/criacao-gestao/capa.jpg?v=202612292357"
   },
   {
    "id": "casas-mor",
@@ -335,7 +345,7 @@
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 3,
+   "versao": 4,
    "legenda": "Duas marcas, um mesmo arco.\n\nO grupo Casas MOR estava nascendo e precisava de duas marcas ao mesmo tempo: a do grupo e a do primeiro lançamento, o Mansões Flor do Cerrado. O arco vem da arquitetura árabe e o símbolo vem do Egito. O ícone é a junção dessas duas referências.\n\nAs cores separam uma da outra. O arco mostra que são da mesma família.\n\nQue lugar faz parte da história da sua empresa?",
    "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
    "historico": [
@@ -350,13 +360,19 @@
      "quando": "27/12",
      "quem": "Mari",
      "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Texto corrigido: arco árabe, símbolo egípcio."
+    },
+    {
+     "versao": 4,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
     }
    ],
    "slides": [
-    "artes/casas-mor/01.jpg?v=202612292330"
+    "artes/casas-mor/01.jpg?v=202612292357"
    ],
-   "capa": "artes/casas-mor/capa.jpg?v=202612292330",
-   "video": "artes/casas-mor/video.mp4?v=202612292330"
+   "capa": "artes/casas-mor/capa.jpg?v=202612292357",
+   "video": "artes/casas-mor/video.mp4?v=202612292357"
   },
   {
    "id": "leo-cacau",
@@ -383,10 +399,10 @@
     }
    ],
    "slides": [
-    "artes/leo-cacau/01.jpg?v=202612292330"
+    "artes/leo-cacau/01.jpg?v=202612292357"
    ],
-   "capa": "artes/leo-cacau/capa.jpg?v=202612292330",
-   "video": "artes/leo-cacau/video.mp4?v=202612292330"
+   "capa": "artes/leo-cacau/capa.jpg?v=202612292357",
+   "video": "artes/leo-cacau/video.mp4?v=202612292357"
   },
   {
    "id": "araujo",
@@ -413,10 +429,10 @@
     }
    ],
    "slides": [
-    "artes/araujo/01.jpg?v=202612292330"
+    "artes/araujo/01.jpg?v=202612292357"
    ],
-   "capa": "artes/araujo/capa.jpg?v=202612292330",
-   "video": "artes/araujo/video.mp4?v=202612292330"
+   "capa": "artes/araujo/capa.jpg?v=202612292357",
+   "video": "artes/araujo/video.mp4?v=202612292357"
   },
   {
    "id": "o-que-recebe",
@@ -449,16 +465,16 @@
     }
    ],
    "slides": [
-    "artes/o-que-recebe/01.jpg?v=202612292330",
-    "artes/o-que-recebe/02.jpg?v=202612292330",
-    "artes/o-que-recebe/03.jpg?v=202612292330",
-    "artes/o-que-recebe/04.jpg?v=202612292330",
-    "artes/o-que-recebe/05.jpg?v=202612292330",
-    "artes/o-que-recebe/06.jpg?v=202612292330",
-    "artes/o-que-recebe/07.jpg?v=202612292330",
-    "artes/o-que-recebe/08.jpg?v=202612292330"
+    "artes/o-que-recebe/01.jpg?v=202612292357",
+    "artes/o-que-recebe/02.jpg?v=202612292357",
+    "artes/o-que-recebe/03.jpg?v=202612292357",
+    "artes/o-que-recebe/04.jpg?v=202612292357",
+    "artes/o-que-recebe/05.jpg?v=202612292357",
+    "artes/o-que-recebe/06.jpg?v=202612292357",
+    "artes/o-que-recebe/07.jpg?v=202612292357",
+    "artes/o-que-recebe/08.jpg?v=202612292357"
    ],
-   "capa": "artes/o-que-recebe/capa.jpg?v=202612292330"
+   "capa": "artes/o-que-recebe/capa.jpg?v=202612292357"
   },
   {
    "id": "oitoporum",
@@ -479,10 +495,10 @@
     }
    ],
    "slides": [
-    "artes/oitoporum/01.jpg?v=202612292330"
+    "artes/oitoporum/01.jpg?v=202612292357"
    ],
-   "capa": "artes/oitoporum/capa.jpg?v=202612292330",
-   "video": "artes/oitoporum/video.mp4?v=202612292330"
+   "capa": "artes/oitoporum/capa.jpg?v=202612292357",
+   "video": "artes/oitoporum/video.mp4?v=202612292357"
   },
   {
    "id": "demora",
@@ -491,7 +507,7 @@
    "tipo": "post",
    "quem": "mari",
    "status": "planejado",
-   "versao": 2,
+   "versao": 3,
    "legenda": "Dá para ter um logo hoje mesmo. Uma marca que só poderia ser sua leva mais tempo.\n\nEsse tempo vai para a conversa, a pesquisa, o rascunho que não serviu e o ajuste fino que quase ninguém nota.\n\nManda para quem está criando uma marca agora e anda com pressa.",
    "nota": "",
    "historico": [
@@ -500,12 +516,18 @@
      "quando": "27/12",
      "quem": "Mari",
      "texto": "Arte ajustada e legenda revisada."
+    },
+    {
+     "versao": 3,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Arte nova na estética do feed, aprovada pela Mari."
     }
    ],
    "slides": [
-    "artes/demora/01.jpg?v=202612292330"
+    "artes/demora/01.jpg?v=202612292357"
    ],
-   "capa": "artes/demora/capa.jpg?v=202612292330"
+   "capa": "artes/demora/capa.jpg?v=202612292357"
   },
   {
    "id": "octavio",
@@ -526,10 +548,10 @@
     }
    ],
    "slides": [
-    "artes/octavio/01.jpg?v=202612292330"
+    "artes/octavio/01.jpg?v=202612292357"
    ],
-   "capa": "artes/octavio/capa.jpg?v=202612292330",
-   "video": "artes/octavio/video.mp4?v=202612292330"
+   "capa": "artes/octavio/capa.jpg?v=202612292357",
+   "video": "artes/octavio/video.mp4?v=202612292357"
   },
   {
    "id": "perdido",
@@ -562,16 +584,16 @@
     }
    ],
    "slides": [
-    "artes/perdido/01.jpg?v=202612292330",
-    "artes/perdido/02.jpg?v=202612292330",
-    "artes/perdido/03.jpg?v=202612292330",
-    "artes/perdido/04.jpg?v=202612292330",
-    "artes/perdido/05.jpg?v=202612292330",
-    "artes/perdido/06.jpg?v=202612292330",
-    "artes/perdido/07.jpg?v=202612292330",
-    "artes/perdido/08.jpg?v=202612292330"
+    "artes/perdido/01.jpg?v=202612292357",
+    "artes/perdido/02.jpg?v=202612292357",
+    "artes/perdido/03.jpg?v=202612292357",
+    "artes/perdido/04.jpg?v=202612292357",
+    "artes/perdido/05.jpg?v=202612292357",
+    "artes/perdido/06.jpg?v=202612292357",
+    "artes/perdido/07.jpg?v=202612292357",
+    "artes/perdido/08.jpg?v=202612292357"
    ],
-   "capa": "artes/perdido/capa.jpg?v=202612292330"
+   "capa": "artes/perdido/capa.jpg?v=202612292357"
   },
   {
    "id": "instituto-couto",
@@ -580,22 +602,28 @@
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 2,
+   "versao": 3,
    "legenda": "Uma casa de método pede uma marca com método.\n\nNo rebranding do Instituto Couto, cada decisão visual partiu do jeito de trabalhar da casa. O símbolo volta ao centro, nada está ali de enfeite e Brasília aparece no eixo e no azulejo de Athos Bulcão.\n\nDa papelaria à recepção, tudo fala a mesma língua.",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. Confirmar a origem da imagem da capa: se for IA, marcar o rótulo ao postar.",
    "historico": [
     {
      "versao": 2,
      "quando": "27/12",
      "quem": "Mari",
      "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada."
+    },
+    {
+     "versao": 3,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
     }
    ],
    "slides": [
-    "artes/instituto-couto/01.jpg?v=202612292330"
+    "artes/instituto-couto/01.jpg?v=202612292357"
    ],
-   "capa": "artes/instituto-couto/capa.jpg?v=202612292330",
-   "video": "artes/instituto-couto/video.mp4?v=202612292330"
+   "capa": "artes/instituto-couto/capa.jpg?v=202612292357",
+   "video": "artes/instituto-couto/video.mp4?v=202612292357"
   },
   {
    "id": "natureza",
@@ -622,15 +650,15 @@
     }
    ],
    "slides": [
-    "artes/natureza/01.jpg?v=202612292330",
-    "artes/natureza/02.jpg?v=202612292330",
-    "artes/natureza/03.jpg?v=202612292330",
-    "artes/natureza/04.jpg?v=202612292330",
-    "artes/natureza/05.jpg?v=202612292330",
-    "artes/natureza/06.jpg?v=202612292330",
-    "artes/natureza/07.jpg?v=202612292330"
+    "artes/natureza/01.jpg?v=202612292357",
+    "artes/natureza/02.jpg?v=202612292357",
+    "artes/natureza/03.jpg?v=202612292357",
+    "artes/natureza/04.jpg?v=202612292357",
+    "artes/natureza/05.jpg?v=202612292357",
+    "artes/natureza/06.jpg?v=202612292357",
+    "artes/natureza/07.jpg?v=202612292357"
    ],
-   "capa": "artes/natureza/capa.jpg?v=202612292330"
+   "capa": "artes/natureza/capa.jpg?v=202612292357"
   },
   {
    "id": "jcezar",
@@ -657,10 +685,10 @@
     }
    ],
    "slides": [
-    "artes/jcezar/01.jpg?v=202612292330"
+    "artes/jcezar/01.jpg?v=202612292357"
    ],
-   "capa": "artes/jcezar/capa.jpg?v=202612292330",
-   "video": "artes/jcezar/video.mp4?v=202612292330"
+   "capa": "artes/jcezar/capa.jpg?v=202612292357",
+   "video": "artes/jcezar/video.mp4?v=202612292357"
   },
   {
    "id": "influencer",
@@ -693,16 +721,16 @@
     }
    ],
    "slides": [
-    "artes/influencer/01.jpg?v=202612292330",
-    "artes/influencer/02.jpg?v=202612292330",
-    "artes/influencer/03.jpg?v=202612292330",
-    "artes/influencer/04.jpg?v=202612292330",
-    "artes/influencer/05.jpg?v=202612292330",
-    "artes/influencer/06.jpg?v=202612292330",
-    "artes/influencer/07.jpg?v=202612292330",
-    "artes/influencer/08.jpg?v=202612292330"
+    "artes/influencer/01.jpg?v=202612292357",
+    "artes/influencer/02.jpg?v=202612292357",
+    "artes/influencer/03.jpg?v=202612292357",
+    "artes/influencer/04.jpg?v=202612292357",
+    "artes/influencer/05.jpg?v=202612292357",
+    "artes/influencer/06.jpg?v=202612292357",
+    "artes/influencer/07.jpg?v=202612292357",
+    "artes/influencer/08.jpg?v=202612292357"
    ],
-   "capa": "artes/influencer/capa.jpg?v=202612292330"
+   "capa": "artes/influencer/capa.jpg?v=202612292357"
   },
   {
    "id": "design-ferramenta",
@@ -735,16 +763,16 @@
     }
    ],
    "slides": [
-    "artes/design-ferramenta/01.jpg?v=202612292330",
-    "artes/design-ferramenta/02.jpg?v=202612292330",
-    "artes/design-ferramenta/03.jpg?v=202612292330",
-    "artes/design-ferramenta/04.jpg?v=202612292330",
-    "artes/design-ferramenta/05.jpg?v=202612292330",
-    "artes/design-ferramenta/06.jpg?v=202612292330",
-    "artes/design-ferramenta/07.jpg?v=202612292330",
-    "artes/design-ferramenta/08.jpg?v=202612292330"
+    "artes/design-ferramenta/01.jpg?v=202612292357",
+    "artes/design-ferramenta/02.jpg?v=202612292357",
+    "artes/design-ferramenta/03.jpg?v=202612292357",
+    "artes/design-ferramenta/04.jpg?v=202612292357",
+    "artes/design-ferramenta/05.jpg?v=202612292357",
+    "artes/design-ferramenta/06.jpg?v=202612292357",
+    "artes/design-ferramenta/07.jpg?v=202612292357",
+    "artes/design-ferramenta/08.jpg?v=202612292357"
    ],
-   "capa": "artes/design-ferramenta/capa.jpg?v=202612292330"
+   "capa": "artes/design-ferramenta/capa.jpg?v=202612292357"
   },
   {
    "id": "solar",
@@ -771,10 +799,10 @@
     }
    ],
    "slides": [
-    "artes/solar/01.jpg?v=202612292330"
+    "artes/solar/01.jpg?v=202612292357"
    ],
-   "capa": "artes/solar/capa.jpg?v=202612292330",
-   "video": "artes/solar/video.mp4?v=202612292330"
+   "capa": "artes/solar/capa.jpg?v=202612292357",
+   "video": "artes/solar/video.mp4?v=202612292357"
   },
   {
    "id": "brasilia-reels",
@@ -801,10 +829,10 @@
     }
    ],
    "slides": [
-    "artes/brasilia-reels/01.jpg?v=202612292330"
+    "artes/brasilia-reels/01.jpg?v=202612292357"
    ],
-   "capa": "artes/brasilia-reels/capa.jpg?v=202612292330",
-   "video": "artes/brasilia-reels/video.mp4?v=202612292330"
+   "capa": "artes/brasilia-reels/capa.jpg?v=202612292357",
+   "video": "artes/brasilia-reels/video.mp4?v=202612292357"
   },
   {
    "id": "moviatto-reels",
@@ -825,10 +853,10 @@
     }
    ],
    "slides": [
-    "artes/moviatto-reels/01.jpg?v=202612292330"
+    "artes/moviatto-reels/01.jpg?v=202612292357"
    ],
-   "capa": "artes/moviatto-reels/capa.jpg?v=202612292330",
-   "video": "artes/moviatto-reels/video.mp4?v=202612292330"
+   "capa": "artes/moviatto-reels/capa.jpg?v=202612292357",
+   "video": "artes/moviatto-reels/video.mp4?v=202612292357"
   },
   {
    "id": "ankraz-reels",
@@ -849,10 +877,10 @@
     }
    ],
    "slides": [
-    "artes/ankraz-reels/01.jpg?v=202612292330"
+    "artes/ankraz-reels/01.jpg?v=202612292357"
    ],
-   "capa": "artes/ankraz-reels/capa.jpg?v=202612292330",
-   "video": "artes/ankraz-reels/video.mp4?v=202612292330"
+   "capa": "artes/ankraz-reels/capa.jpg?v=202612292357",
+   "video": "artes/ankraz-reels/video.mp4?v=202612292357"
   }
  ],
  "standby": [
@@ -867,9 +895,9 @@
    "nota": "Em stand-by desde 23/12/2026: ainda não há vídeo pronto. A vaga de 08/01 continua guardada na prévia do feed no Canva.",
    "historico": [],
    "slides": [
-    "artes/bastidor/01.jpg?v=202612292330"
+    "artes/bastidor/01.jpg?v=202612292357"
    ],
-   "capa": "artes/bastidor/capa.jpg?v=202612292330"
+   "capa": "artes/bastidor/capa.jpg?v=202612292357"
   },
   {
    "id": "como-cria-marca",
@@ -882,9 +910,9 @@
    "nota": "Em stand-by desde 23/12/2026: ainda não há vídeo pronto. A vaga de 10/01 continua guardada na prévia do feed no Canva.",
    "historico": [],
    "slides": [
-    "artes/como-cria-marca/01.jpg?v=202612292330"
+    "artes/como-cria-marca/01.jpg?v=202612292357"
    ],
-   "capa": "artes/como-cria-marca/capa.jpg?v=202612292330"
+   "capa": "artes/como-cria-marca/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-2_03",
@@ -897,9 +925,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-2_03/01.jpg?v=202612292330"
+    "artes/sb-2_03/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-2_03/capa.jpg?v=202612292330"
+   "capa": "artes/sb-2_03/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-2_09",
@@ -912,9 +940,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-2_09/01.jpg?v=202612292330"
+    "artes/sb-2_09/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-2_09/capa.jpg?v=202612292330"
+   "capa": "artes/sb-2_09/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-2_11",
@@ -927,9 +955,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-2_11/01.jpg?v=202612292330"
+    "artes/sb-2_11/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-2_11/capa.jpg?v=202612292330"
+   "capa": "artes/sb-2_11/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-3_03",
@@ -942,9 +970,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_03/01.jpg?v=202612292330"
+    "artes/sb-3_03/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-3_03/capa.jpg?v=202612292330"
+   "capa": "artes/sb-3_03/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-3_05",
@@ -957,9 +985,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_05/01.jpg?v=202612292330"
+    "artes/sb-3_05/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-3_05/capa.jpg?v=202612292330"
+   "capa": "artes/sb-3_05/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-3_10",
@@ -972,9 +1000,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_10/01.jpg?v=202612292330"
+    "artes/sb-3_10/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-3_10/capa.jpg?v=202612292330"
+   "capa": "artes/sb-3_10/capa.jpg?v=202612292357"
   },
   {
    "id": "sb-3_11",
@@ -987,9 +1015,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_11/01.jpg?v=202612292330"
+    "artes/sb-3_11/01.jpg?v=202612292357"
    ],
-   "capa": "artes/sb-3_11/capa.jpg?v=202612292330"
+   "capa": "artes/sb-3_11/capa.jpg?v=202612292357"
   },
   {
    "id": "gfa",
@@ -1002,10 +1030,10 @@
    "nota": "Em stand-by a pedido da Mari (27/12/2026).",
    "historico": [],
    "slides": [
-    "artes/gfa/01.jpg?v=202612292330"
+    "artes/gfa/01.jpg?v=202612292357"
    ],
-   "capa": "artes/gfa/capa.jpg?v=202612292330",
-   "video": "artes/gfa/video.mp4?v=202612292330"
+   "capa": "artes/gfa/capa.jpg?v=202612292357",
+   "video": "artes/gfa/video.mp4?v=202612292357"
   }
  ],
  "no_ar": [
@@ -1013,67 +1041,67 @@
    "link": "https://www.instagram.com/studioluz.brand/p/DZnD86sRe8B/",
    "tipo": "post",
    "fixado": true,
-   "capa": "artes/no-ar/01.jpg?v=202612292330"
+   "capa": "artes/no-ar/01.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/amarianaluz/reel/DZ8kHUhPzHs/",
    "tipo": "reels",
    "fixado": true,
-   "capa": "artes/no-ar/02.jpg?v=202612292330"
+   "capa": "artes/no-ar/02.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZnDW4lRVCp/",
    "tipo": "post",
    "fixado": true,
-   "capa": "artes/no-ar/03.jpg?v=202612292330"
+   "capa": "artes/no-ar/03.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/amarianaluz/reel/DaNtrlLxcsw/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/04.jpg?v=202612292330"
+   "capa": "artes/no-ar/04.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZnDx6PxXnM/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/05.jpg?v=202612292330"
+   "capa": "artes/no-ar/05.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoNpi_DO-_/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/06.jpg?v=202612292330"
+   "capa": "artes/no-ar/06.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoN0hpjPme/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/07.jpg?v=202612292330"
+   "capa": "artes/no-ar/07.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoNT2xjLbo/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/08.jpg?v=202612292330"
+   "capa": "artes/no-ar/08.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoNdbRDF2U/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/09.jpg?v=202612292330"
+   "capa": "artes/no-ar/09.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoOBPEjIIX/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/10.jpg?v=202612292330"
+   "capa": "artes/no-ar/10.jpg?v=202612292357"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoPH3fjHu8/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/11.jpg?v=202612292330"
+   "capa": "artes/no-ar/11.jpg?v=202612292357"
   }
  ],
  "respostas": []

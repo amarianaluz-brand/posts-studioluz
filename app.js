@@ -172,7 +172,7 @@ function montarGrade() {
   } else if (aba === 'feed') {
     const noFeed = todos().filter((p) => lugarDe(p) === 'feed' && dataDe(p));  /* posts com 'fixado' (1, 2, 3) vão para o topo, como no Instagram */
     itens = [...noFeed.filter((p) => p.fixado).sort((x, y) => x.fixado - y.fixado).map(quadroPost), ...D.no_ar.filter((n) => n.fixado).map(quadroNoAr),
-      ...noFeed.filter((p) => !p.fixado).sort((x, y) => dataDe(y).localeCompare(dataDe(x))).map(quadroPost), ...D.no_ar.filter((n) => !n.fixado).map(quadroNoAr)];
+      ...noFeed.filter((p) => !p.fixado).reverse().sort((x, y) => dataDe(y).localeCompare(dataDe(x))).map(quadroPost), ...D.no_ar.filter((n) => !n.fixado).map(quadroNoAr)];
   } else if (aba === 'aprovar') {
     itens = pendentes().map(quadroPost);
     if (!itens.length) itens = [el('p', { class: 'vazio' }, 'Tudo aprovado por aqui. Obrigada!')];

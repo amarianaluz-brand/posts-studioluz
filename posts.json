@@ -14,13 +14,13 @@
   ],
   "link": "www.studioluzbrand.com",
   "destaques": [],
-  "avatar": "artes/perfil/avatar.jpg?v=202612301819"
+  "avatar": "artes/perfil/avatar.jpg?v=202612301846"
  },
  "destaques": [],
  "posts": [
   {
    "id": "3-perguntas",
-   "data": "2026-12-26",
+   "data": "2026-12-30",
    "titulo": "3 perguntas pra sua marca antes de 2027",
    "tipo": "reels",
    "quem": "mari",
@@ -37,44 +37,14 @@
     }
    ],
    "slides": [
-    "artes/3-perguntas/01.jpg?v=202612301819"
+    "artes/3-perguntas/01.jpg?v=202612301846"
    ],
-   "capa": "artes/3-perguntas/capa.jpg?v=202612301819",
-   "video": "artes/3-perguntas/video.mp4?v=202612301819"
-  },
-  {
-   "id": "brasilia-carrossel",
-   "data": "2026-12-27",
-   "titulo": "Brasília Iluminação",
-   "tipo": "carrossel",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 2,
-   "legenda": "Quem projeta luz em Brasília não precisa procurar referência longe.\n\nNo rebranding da Brasília Iluminação, o nome ficou e o símbolo nasceu da cidade: as colunas de Niemeyer viram um feixe de luz que atravessa o B, os azulejos de Athos Bulcão viram padrão e a paleta traz o calor do fim de tarde.\n\nArrasta para ver de onde saiu cada escolha. Se a sua marca também precisa contar melhor o que você faz, me chama no direct.",
-   "nota": "Tem imagem de IA (card 1): marcar o rótulo ao postar.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "29/12",
-     "quem": "Claude",
-     "texto": "Capa e miolo refeitos na nova estética do feed."
-    }
-   ],
-   "slides": [
-    "artes/brasilia-carrossel/01.jpg?v=202612301819",
-    "artes/brasilia-carrossel/02.jpg?v=202612301819",
-    "artes/brasilia-carrossel/03.jpg?v=202612301819",
-    "artes/brasilia-carrossel/04.jpg?v=202612301819",
-    "artes/brasilia-carrossel/05.jpg?v=202612301819",
-    "artes/brasilia-carrossel/06.jpg?v=202612301819",
-    "artes/brasilia-carrossel/07.jpg?v=202612301819",
-    "artes/brasilia-carrossel/08.jpg?v=202612301819"
-   ],
-   "capa": "artes/brasilia-carrossel/capa.jpg?v=202612301819"
+   "capa": "artes/3-perguntas/capa.jpg?v=202612301846",
+   "video": "artes/3-perguntas/video.mp4?v=202612301846"
   },
   {
    "id": "6-anos",
-   "data": "2026-12-29",
+   "data": "2026-12-31",
    "titulo": "O que eu aprendi criando marcas nos últimos 6 anos",
    "tipo": "carrossel",
    "quem": "mari",
@@ -103,45 +73,69 @@
     }
    ],
    "slides": [
-    "artes/6-anos/01.jpg?v=202612301819",
-    "artes/6-anos/02.jpg?v=202612301819",
-    "artes/6-anos/03.jpg?v=202612301819",
-    "artes/6-anos/04.jpg?v=202612301819",
-    "artes/6-anos/05.jpg?v=202612301819",
-    "artes/6-anos/06.jpg?v=202612301819",
-    "artes/6-anos/07.jpg?v=202612301819",
-    "artes/6-anos/08.jpg?v=202612301819"
+    "artes/6-anos/01.jpg?v=202612301846",
+    "artes/6-anos/02.jpg?v=202612301846",
+    "artes/6-anos/03.jpg?v=202612301846",
+    "artes/6-anos/04.jpg?v=202612301846",
+    "artes/6-anos/05.jpg?v=202612301846",
+    "artes/6-anos/06.jpg?v=202612301846",
+    "artes/6-anos/07.jpg?v=202612301846",
+    "artes/6-anos/08.jpg?v=202612301846"
    ],
-   "capa": "artes/6-anos/capa.jpg?v=202612301819",
+   "capa": "artes/6-anos/capa.jpg?v=202612301846",
    "opcoes": {
     "pergunta": "Qual foto você prefere na capa?",
     "itens": [
      {
       "rotulo": "Foto A",
-      "img": "artes/6-anos/opcao-a.jpg?v=202612301819"
+      "img": "artes/6-anos/opcao-a.jpg?v=202612301846"
      },
      {
       "rotulo": "Foto B",
-      "img": "artes/6-anos/opcao-b.jpg?v=202612301819"
+      "img": "artes/6-anos/opcao-b.jpg?v=202612301846"
      },
      {
       "rotulo": "Foto C",
-      "img": "artes/6-anos/opcao-c.jpg?v=202612301819"
+      "img": "artes/6-anos/opcao-c.jpg?v=202612301846"
      },
      {
       "rotulo": "Foto D",
-      "img": "artes/6-anos/opcao-d.jpg?v=202612301819"
+      "img": "artes/6-anos/opcao-d.jpg?v=202612301846"
      },
      {
       "rotulo": "Foto E",
-      "img": "artes/6-anos/opcao-e.jpg?v=202612301819"
+      "img": "artes/6-anos/opcao-e.jpg?v=202612301846"
      }
     ]
    }
   },
   {
+   "id": "obrigada-2026",
+   "data": "2026-12-31",
+   "titulo": "Obrigada por 2026",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Esse ano foi feito de marcas que saíram do papel e de clientes que decidiram junto comigo. Obrigada a cada um que confiou, e a você que acompanha por aqui.\nAté 2027.",
+   "nota": "",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
+    }
+   ],
+   "slides": [
+    "artes/obrigada-2026/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/obrigada-2026/capa.jpg?v=202612301846",
+   "video": "artes/obrigada-2026/video.mp4?v=202612301846"
+  },
+  {
    "id": "ankraz-carrossel",
-   "data": "2026-12-30",
+   "data": "2027-01-01",
    "titulo": "Ankraz",
    "tipo": "carrossel",
    "quem": "mari",
@@ -170,136 +164,46 @@
     }
    ],
    "slides": [
-    "artes/ankraz-carrossel/01.jpg?v=202612301819",
-    "artes/ankraz-carrossel/02.jpg?v=202612301819",
-    "artes/ankraz-carrossel/03.jpg?v=202612301819",
-    "artes/ankraz-carrossel/04.jpg?v=202612301819",
-    "artes/ankraz-carrossel/05.jpg?v=202612301819",
-    "artes/ankraz-carrossel/06.jpg?v=202612301819",
-    "artes/ankraz-carrossel/07.jpg?v=202612301819",
-    "artes/ankraz-carrossel/08.jpg?v=202612301819"
+    "artes/ankraz-carrossel/01.jpg?v=202612301846",
+    "artes/ankraz-carrossel/02.jpg?v=202612301846",
+    "artes/ankraz-carrossel/03.jpg?v=202612301846",
+    "artes/ankraz-carrossel/04.jpg?v=202612301846",
+    "artes/ankraz-carrossel/05.jpg?v=202612301846",
+    "artes/ankraz-carrossel/06.jpg?v=202612301846",
+    "artes/ankraz-carrossel/07.jpg?v=202612301846",
+    "artes/ankraz-carrossel/08.jpg?v=202612301846"
    ],
-   "capa": "artes/ankraz-carrossel/capa.jpg?v=202612301819"
+   "capa": "artes/ankraz-carrossel/capa.jpg?v=202612301846"
   },
   {
-   "id": "obrigada-2026",
-   "data": "2026-12-31",
-   "titulo": "Obrigada por 2026",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 2,
-   "legenda": "Esse ano foi feito de marcas que saíram do papel e de clientes que decidiram junto comigo. Obrigada a cada um que confiou, e a você que acompanha por aqui.\nAté 2027.",
-   "nota": "",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "29/12",
-     "quem": "Claude",
-     "texto": "Capa nova na estética do feed, aprovada pela Mari."
-    }
-   ],
-   "slides": [
-    "artes/obrigada-2026/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/obrigada-2026/capa.jpg?v=202612301819",
-   "video": "artes/obrigada-2026/video.mp4?v=202612301819"
-  },
-  {
-   "id": "sife",
+   "id": "brasilia-carrossel",
    "data": "2027-01-02",
-   "titulo": "Sife Arquitetura",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 4,
-   "legenda": "Trocar o nome seria jogar fora um ativo.\n\nA Sife Arquitetura já tinha um nome registrado e reconhecido. A imagem é que tinha ficado para trás. Mantive o nome e redesenhei o resto: o logotipo, a paleta e o padrão, que agora vão do cartão à caixa de entrega do projeto.\n\nVocê manteria o nome da sua empresa se fosse refazer a marca hoje?",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
-    },
-    {
-     "versao": 3,
-     "quando": "28/12",
-     "quem": "Mari",
-     "texto": "Três opções novas de capa para você escolher."
-    },
-    {
-     "versao": 4,
-     "quando": "29/12",
-     "quem": "Claude",
-     "texto": "Capa nova na estética do feed, aprovada pela Mari. Entra no lugar das três opções."
-    }
-   ],
-   "slides": [
-    "artes/sife/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/sife/capa.jpg?v=202612301819",
-   "video": "artes/sife/video.mp4?v=202612301819"
-  },
-  {
-   "id": "4-etapas",
-   "data": "2027-01-05",
-   "titulo": "Uma marca em 4 etapas",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 2,
-   "legenda": "Toda marca que eu crio passa por quatro etapas, sempre na mesma ordem: escutar, estratégia, desenho e sistema.\n\nNeste vídeo, mostro cada uma no rebranding do Instituto Couto. Lá, o ponto de partida foi entender o método da casa. O símbolo veio depois, como consequência.\n\nQual dessas etapas você acha que mais gente pula?",
-   "nota": "",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "29/12",
-     "quem": "Claude",
-     "texto": "Capa nova na estética do feed, aprovada pela Mari."
-    }
-   ],
-   "slides": [
-    "artes/4-etapas/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/4-etapas/capa.jpg?v=202612301819",
-   "video": "artes/4-etapas/video.mp4?v=202612301819"
-  },
-  {
-   "id": "moviatto-carrossel",
-   "data": "2027-01-06",
-   "titulo": "Moviatto",
+   "titulo": "Brasília Iluminação",
    "tipo": "carrossel",
    "quem": "mari",
    "status": "planejado",
-   "versao": 3,
-   "legenda": "Uma produtora que vive de movimento não podia ter uma marca parada.\n\nSão mais de nove anos de audiovisual. A Moviatto chegou com o nome novo escolhido e precisava de uma marca à altura dele. A assinatura parece riscada num gesto só, as cores vêm do set e os feixes de luz viraram linguagem visual.\n\nArrasta para ver o antes e o depois. Se a sua empresa cresceu e a marca ficou para trás, me chama no direct.",
-   "nota": "Conferir se a placa do card 1 foi feita com IA. Se foi, marcar o rótulo ao postar.",
+   "versao": 2,
+   "legenda": "Quem projeta luz em Brasília não precisa procurar referência longe.\n\nNo rebranding da Brasília Iluminação, o nome ficou e o símbolo nasceu da cidade: as colunas de Niemeyer viram um feixe de luz que atravessa o B, os azulejos de Athos Bulcão viram padrão e a paleta traz o calor do fim de tarde.\n\nArrasta para ver de onde saiu cada escolha. Se a sua marca também precisa contar melhor o que você faz, me chama no direct.",
+   "nota": "Tem imagem de IA (card 1): marcar o rótulo ao postar.",
    "historico": [
     {
      "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Ajustes nos cards 4 e 7. Legenda revisada."
-    },
-    {
-     "versao": 3,
      "quando": "29/12",
      "quem": "Claude",
      "texto": "Capa e miolo refeitos na nova estética do feed."
     }
    ],
    "slides": [
-    "artes/moviatto-carrossel/01.jpg?v=202612301819",
-    "artes/moviatto-carrossel/02.jpg?v=202612301819",
-    "artes/moviatto-carrossel/03.jpg?v=202612301819",
-    "artes/moviatto-carrossel/04.jpg?v=202612301819",
-    "artes/moviatto-carrossel/05.jpg?v=202612301819",
-    "artes/moviatto-carrossel/06.jpg?v=202612301819",
-    "artes/moviatto-carrossel/07.jpg?v=202612301819",
-    "artes/moviatto-carrossel/08.jpg?v=202612301819"
+    "artes/brasilia-carrossel/01.jpg?v=202612301846",
+    "artes/brasilia-carrossel/02.jpg?v=202612301846",
+    "artes/brasilia-carrossel/03.jpg?v=202612301846",
+    "artes/brasilia-carrossel/04.jpg?v=202612301846",
+    "artes/brasilia-carrossel/05.jpg?v=202612301846",
+    "artes/brasilia-carrossel/06.jpg?v=202612301846",
+    "artes/brasilia-carrossel/07.jpg?v=202612301846",
+    "artes/brasilia-carrossel/08.jpg?v=202612301846"
    ],
-   "capa": "artes/moviatto-carrossel/capa.jpg?v=202612301819"
+   "capa": "artes/brasilia-carrossel/capa.jpg?v=202612301846"
   },
   {
    "id": "criacao-gestao",
@@ -350,24 +254,120 @@
     }
    ],
    "slides": [
-    "artes/criacao-gestao/01.jpg?v=202612301819",
-    "artes/criacao-gestao/02.jpg?v=202612301819",
-    "artes/criacao-gestao/03.jpg?v=202612301819",
-    "artes/criacao-gestao/04.jpg?v=202612301819",
-    "artes/criacao-gestao/05.jpg?v=202612301819",
-    "artes/criacao-gestao/06.jpg?v=202612301819",
-    "artes/criacao-gestao/07.jpg?v=202612301819",
-    "artes/criacao-gestao/08.jpg?v=202612301819",
-    "artes/criacao-gestao/09.jpg?v=202612301819",
-    "artes/criacao-gestao/10.jpg?v=202612301819",
-    "artes/criacao-gestao/11.jpg?v=202612301819",
-    "artes/criacao-gestao/12.jpg?v=202612301819",
-    "artes/criacao-gestao/13.jpg?v=202612301819",
-    "artes/criacao-gestao/14.jpg?v=202612301819",
-    "artes/criacao-gestao/15.jpg?v=202612301819",
-    "artes/criacao-gestao/16.jpg?v=202612301819"
+    "artes/criacao-gestao/01.jpg?v=202612301846",
+    "artes/criacao-gestao/02.jpg?v=202612301846",
+    "artes/criacao-gestao/03.jpg?v=202612301846",
+    "artes/criacao-gestao/04.jpg?v=202612301846",
+    "artes/criacao-gestao/05.jpg?v=202612301846",
+    "artes/criacao-gestao/06.jpg?v=202612301846",
+    "artes/criacao-gestao/07.jpg?v=202612301846",
+    "artes/criacao-gestao/08.jpg?v=202612301846",
+    "artes/criacao-gestao/09.jpg?v=202612301846",
+    "artes/criacao-gestao/10.jpg?v=202612301846",
+    "artes/criacao-gestao/11.jpg?v=202612301846",
+    "artes/criacao-gestao/12.jpg?v=202612301846",
+    "artes/criacao-gestao/13.jpg?v=202612301846",
+    "artes/criacao-gestao/14.jpg?v=202612301846",
+    "artes/criacao-gestao/15.jpg?v=202612301846",
+    "artes/criacao-gestao/16.jpg?v=202612301846"
    ],
-   "capa": "artes/criacao-gestao/capa.jpg?v=202612301819"
+   "capa": "artes/criacao-gestao/capa.jpg?v=202612301846"
+  },
+  {
+   "id": "sife",
+   "data": "2027-01-04",
+   "titulo": "Sife Arquitetura",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 4,
+   "legenda": "Trocar o nome seria jogar fora um ativo.\n\nA Sife Arquitetura já tinha um nome registrado e reconhecido. A imagem é que tinha ficado para trás. Mantive o nome e redesenhei o resto: o logotipo, a paleta e o padrão, que agora vão do cartão à caixa de entrega do projeto.\n\nVocê manteria o nome da sua empresa se fosse refazer a marca hoje?",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
+    },
+    {
+     "versao": 3,
+     "quando": "28/12",
+     "quem": "Mari",
+     "texto": "Três opções novas de capa para você escolher."
+    },
+    {
+     "versao": 4,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari. Entra no lugar das três opções."
+    }
+   ],
+   "slides": [
+    "artes/sife/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/sife/capa.jpg?v=202612301846",
+   "video": "artes/sife/video.mp4?v=202612301846"
+  },
+  {
+   "id": "moviatto-carrossel",
+   "data": "2027-01-05",
+   "titulo": "Moviatto",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 3,
+   "legenda": "Uma produtora que vive de movimento não podia ter uma marca parada.\n\nSão mais de nove anos de audiovisual. A Moviatto chegou com o nome novo escolhido e precisava de uma marca à altura dele. A assinatura parece riscada num gesto só, as cores vêm do set e os feixes de luz viraram linguagem visual.\n\nArrasta para ver o antes e o depois. Se a sua empresa cresceu e a marca ficou para trás, me chama no direct.",
+   "nota": "Conferir se a placa do card 1 foi feita com IA. Se foi, marcar o rótulo ao postar.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Ajustes nos cards 4 e 7. Legenda revisada."
+    },
+    {
+     "versao": 3,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa e miolo refeitos na nova estética do feed."
+    }
+   ],
+   "slides": [
+    "artes/moviatto-carrossel/01.jpg?v=202612301846",
+    "artes/moviatto-carrossel/02.jpg?v=202612301846",
+    "artes/moviatto-carrossel/03.jpg?v=202612301846",
+    "artes/moviatto-carrossel/04.jpg?v=202612301846",
+    "artes/moviatto-carrossel/05.jpg?v=202612301846",
+    "artes/moviatto-carrossel/06.jpg?v=202612301846",
+    "artes/moviatto-carrossel/07.jpg?v=202612301846",
+    "artes/moviatto-carrossel/08.jpg?v=202612301846"
+   ],
+   "capa": "artes/moviatto-carrossel/capa.jpg?v=202612301846"
+  },
+  {
+   "id": "4-etapas",
+   "data": "2027-01-06",
+   "titulo": "Uma marca em 4 etapas",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Toda marca que eu crio passa por quatro etapas, sempre na mesma ordem: escutar, estratégia, desenho e sistema.\n\nNeste vídeo, mostro cada uma no rebranding do Instituto Couto. Lá, o ponto de partida foi entender o método da casa. O símbolo veio depois, como consequência.\n\nQual dessas etapas você acha que mais gente pula?",
+   "nota": "",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa nova na estética do feed, aprovada pela Mari."
+    }
+   ],
+   "slides": [
+    "artes/4-etapas/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/4-etapas/capa.jpg?v=202612301846",
+   "video": "artes/4-etapas/video.mp4?v=202612301846"
   },
   {
    "id": "casas-mor",
@@ -406,103 +406,31 @@
     }
    ],
    "slides": [
-    "artes/casas-mor/01.jpg?v=202612301819"
+    "artes/casas-mor/01.jpg?v=202612301846"
    ],
-   "capa": "artes/casas-mor/capa.jpg?v=202612301819",
-   "video": "artes/casas-mor/video.mp4?v=202612301819",
+   "capa": "artes/casas-mor/capa.jpg?v=202612301846",
+   "video": "artes/casas-mor/video.mp4?v=202612301846",
    "opcoes": {
     "pergunta": "Qual capa você prefere?",
     "itens": [
      {
       "rotulo": "Capa A, laje no deserto",
-      "img": "artes/casas-mor/opcao-a.jpg?v=202612301819"
+      "img": "artes/casas-mor/opcao-a.jpg?v=202612301846"
      },
      {
       "rotulo": "Capa B, salão de colunas",
-      "img": "artes/casas-mor/opcao-b.jpg?v=202612301819"
+      "img": "artes/casas-mor/opcao-b.jpg?v=202612301846"
      },
      {
       "rotulo": "Capa C, calcário e palmeira",
-      "img": "artes/casas-mor/opcao-c.jpg?v=202612301819"
+      "img": "artes/casas-mor/opcao-c.jpg?v=202612301846"
      }
     ]
    }
   },
   {
-   "id": "leo-cacau",
-   "data": "2027-01-09",
-   "titulo": "Léo Cacau",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 4,
-   "legenda": "Quem compra um bom chocolate quer saber de onde vem o cacau. E quem está por trás dele.\n\nPor isso, na marca nova da Léo Cacau, o fundador é o símbolo, com chapéu e tudo. Em volta dele, o cacau e uma paleta de terra.\n\nQue parte da sua história ainda não aparece na sua marca?",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
-    },
-    {
-     "versao": 3,
-     "quando": "28/12",
-     "quem": "Mari",
-     "texto": "Volta a capa anterior, refeita a partir do mockup original em alta."
-    },
-    {
-     "versao": 4,
-     "quando": "30/12",
-     "quem": "Claude",
-     "texto": "Capa refeita para o feed: caixas."
-    }
-   ],
-   "slides": [
-    "artes/leo-cacau/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/leo-cacau/capa.jpg?v=202612301819",
-   "video": "artes/leo-cacau/video.mp4?v=202612301819"
-  },
-  {
-   "id": "araujo",
-   "data": "2027-01-12",
-   "titulo": "Araújo Security",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 4,
-   "legenda": "O pedido era uma marca minimalista com a letra A. O mercado já estava cheio delas.\n\nPor isso, antes de desenhar, mapeei a concorrência da Araújo Security, corretora de seguros empresariais. Na criação da marca, o minimalismo ficou e ganhou função: o ponto da letra marca onde a proteção começa.\n\nNa sua área, o que todas as marcas têm de igual?",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
-    },
-    {
-     "versao": 3,
-     "quando": "28/12",
-     "quem": "Mari",
-     "texto": "Volta a capa anterior (o cartão), em alta resolução e com a logo no centro."
-    },
-    {
-     "versao": 4,
-     "quando": "30/12",
-     "quem": "Claude",
-     "texto": "Capa refeita para o feed: símbolo sobre caramelo."
-    }
-   ],
-   "slides": [
-    "artes/araujo/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/araujo/capa.jpg?v=202612301819",
-   "video": "artes/araujo/video.mp4?v=202612301819"
-  },
-  {
    "id": "o-que-recebe",
-   "data": "2027-01-13",
+   "data": "2027-01-09",
    "titulo": "O que você recebe quando contrata a criação de uma marca",
    "tipo": "carrossel",
    "quem": "mari",
@@ -537,44 +465,92 @@
     }
    ],
    "slides": [
-    "artes/o-que-recebe/01.jpg?v=202612301819",
-    "artes/o-que-recebe/02.jpg?v=202612301819",
-    "artes/o-que-recebe/03.jpg?v=202612301819",
-    "artes/o-que-recebe/04.jpg?v=202612301819",
-    "artes/o-que-recebe/05.jpg?v=202612301819",
-    "artes/o-que-recebe/06.jpg?v=202612301819",
-    "artes/o-que-recebe/07.jpg?v=202612301819",
-    "artes/o-que-recebe/08.jpg?v=202612301819"
+    "artes/o-que-recebe/01.jpg?v=202612301846",
+    "artes/o-que-recebe/02.jpg?v=202612301846",
+    "artes/o-que-recebe/03.jpg?v=202612301846",
+    "artes/o-que-recebe/04.jpg?v=202612301846",
+    "artes/o-que-recebe/05.jpg?v=202612301846",
+    "artes/o-que-recebe/06.jpg?v=202612301846",
+    "artes/o-que-recebe/07.jpg?v=202612301846",
+    "artes/o-que-recebe/08.jpg?v=202612301846"
    ],
-   "capa": "artes/o-que-recebe/capa.jpg?v=202612301819"
+   "capa": "artes/o-que-recebe/capa.jpg?v=202612301846"
   },
   {
-   "id": "oitoporum",
-   "data": "2027-01-14",
-   "titulo": "OitoporUm",
+   "id": "leo-cacau",
+   "data": "2027-01-12",
+   "titulo": "Léo Cacau",
    "tipo": "reels",
    "quem": "mari",
    "status": "planejado",
-   "versao": 2,
-   "legenda": "Oito ideias, um objetivo: fazer a empresa do cliente crescer.\n\nO OitoporUm é uma consultoria contábil e financeira, e a marca nasceu do jeito como ela trabalha. No símbolo, o oito abraça o um. O padrão, o cartão e a fachada partem dessa mesma forma.\n\nQuando alguém vê a sua marca, entende como você trabalha?",
+   "versao": 4,
+   "legenda": "Quem compra um bom chocolate quer saber de onde vem o cacau. E quem está por trás dele.\n\nPor isso, na marca nova da Léo Cacau, o fundador é o símbolo, com chapéu e tudo. Em volta dele, o cacau e uma paleta de terra.\n\nQue parte da sua história ainda não aparece na sua marca?",
    "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
    "historico": [
     {
      "versao": 2,
      "quando": "27/12",
      "quem": "Mari",
-     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada."
+     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
+    },
+    {
+     "versao": 3,
+     "quando": "28/12",
+     "quem": "Mari",
+     "texto": "Volta a capa anterior, refeita a partir do mockup original em alta."
+    },
+    {
+     "versao": 4,
+     "quando": "30/12",
+     "quem": "Claude",
+     "texto": "Capa refeita para o feed: caixas."
     }
    ],
    "slides": [
-    "artes/oitoporum/01.jpg?v=202612301819"
+    "artes/leo-cacau/01.jpg?v=202612301846"
    ],
-   "capa": "artes/oitoporum/capa.jpg?v=202612301819",
-   "video": "artes/oitoporum/video.mp4?v=202612301819"
+   "capa": "artes/leo-cacau/capa.jpg?v=202612301846",
+   "video": "artes/leo-cacau/video.mp4?v=202612301846"
+  },
+  {
+   "id": "araujo",
+   "data": "2027-01-13",
+   "titulo": "Araújo Security",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 4,
+   "legenda": "O pedido era uma marca minimalista com a letra A. O mercado já estava cheio delas.\n\nPor isso, antes de desenhar, mapeei a concorrência da Araújo Security, corretora de seguros empresariais. Na criação da marca, o minimalismo ficou e ganhou função: o ponto da letra marca onde a proteção começa.\n\nNa sua área, o que todas as marcas têm de igual?",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
+    },
+    {
+     "versao": 3,
+     "quando": "28/12",
+     "quem": "Mari",
+     "texto": "Volta a capa anterior (o cartão), em alta resolução e com a logo no centro."
+    },
+    {
+     "versao": 4,
+     "quando": "30/12",
+     "quem": "Claude",
+     "texto": "Capa refeita para o feed: símbolo sobre caramelo."
+    }
+   ],
+   "slides": [
+    "artes/araujo/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/araujo/capa.jpg?v=202612301846",
+   "video": "artes/araujo/video.mp4?v=202612301846"
   },
   {
    "id": "demora",
-   "data": "2027-01-15",
+   "data": "2027-01-14",
    "titulo": "Leva tempo porque estamos criando algo único",
    "tipo": "post",
    "quem": "mari",
@@ -603,9 +579,33 @@
     }
    ],
    "slides": [
-    "artes/demora/01.jpg?v=202612301819"
+    "artes/demora/01.jpg?v=202612301846"
    ],
-   "capa": "artes/demora/capa.jpg?v=202612301819"
+   "capa": "artes/demora/capa.jpg?v=202612301846"
+  },
+  {
+   "id": "oitoporum",
+   "data": "2027-01-15",
+   "titulo": "OitoporUm",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 2,
+   "legenda": "Oito ideias, um objetivo: fazer a empresa do cliente crescer.\n\nO OitoporUm é uma consultoria contábil e financeira, e a marca nasceu do jeito como ela trabalha. No símbolo, o oito abraça o um. O padrão, o cartão e a fachada partem dessa mesma forma.\n\nQuando alguém vê a sua marca, entende como você trabalha?",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada."
+    }
+   ],
+   "slides": [
+    "artes/oitoporum/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/oitoporum/capa.jpg?v=202612301846",
+   "video": "artes/oitoporum/video.mp4?v=202612301846"
   },
   {
    "id": "octavio",
@@ -632,10 +632,10 @@
     }
    ],
    "slides": [
-    "artes/octavio/01.jpg?v=202612301819"
+    "artes/octavio/01.jpg?v=202612301846"
    ],
-   "capa": "artes/octavio/capa.jpg?v=202612301819",
-   "video": "artes/octavio/video.mp4?v=202612301819"
+   "capa": "artes/octavio/capa.jpg?v=202612301846",
+   "video": "artes/octavio/video.mp4?v=202612301846"
   },
   {
    "id": "perdido",
@@ -668,16 +668,16 @@
     }
    ],
    "slides": [
-    "artes/perdido/01.jpg?v=202612301819",
-    "artes/perdido/02.jpg?v=202612301819",
-    "artes/perdido/03.jpg?v=202612301819",
-    "artes/perdido/04.jpg?v=202612301819",
-    "artes/perdido/05.jpg?v=202612301819",
-    "artes/perdido/06.jpg?v=202612301819",
-    "artes/perdido/07.jpg?v=202612301819",
-    "artes/perdido/08.jpg?v=202612301819"
+    "artes/perdido/01.jpg?v=202612301846",
+    "artes/perdido/02.jpg?v=202612301846",
+    "artes/perdido/03.jpg?v=202612301846",
+    "artes/perdido/04.jpg?v=202612301846",
+    "artes/perdido/05.jpg?v=202612301846",
+    "artes/perdido/06.jpg?v=202612301846",
+    "artes/perdido/07.jpg?v=202612301846",
+    "artes/perdido/08.jpg?v=202612301846"
    ],
-   "capa": "artes/perdido/capa.jpg?v=202612301819"
+   "capa": "artes/perdido/capa.jpg?v=202612301846"
   },
   {
    "id": "instituto-couto",
@@ -704,76 +704,14 @@
     }
    ],
    "slides": [
-    "artes/instituto-couto/01.jpg?v=202612301819"
+    "artes/instituto-couto/01.jpg?v=202612301846"
    ],
-   "capa": "artes/instituto-couto/capa.jpg?v=202612301819",
-   "video": "artes/instituto-couto/video.mp4?v=202612301819"
-  },
-  {
-   "id": "natureza",
-   "data": "2027-01-20",
-   "titulo": "A natureza fez. A gente só copia.",
-   "tipo": "carrossel",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 4,
-   "legenda": "Antes de existir designer, já existia design.\n\nO bico de uma ave, uma concha, um cupinzeiro, a cor do céu no fim da tarde. Muita coisa que a gente chama de inovação começou com alguém reparando no que já estava ali.\n\nNas marcas que eu crio, a pergunta é parecida: o que já existe na sua história que ninguém parou para olhar?\n\nSalva para o dia em que faltar ideia.",
-   "nota": "Card 2: dar crédito na legenda. Onça 1: foto Agência Brasília (CC BY 2.0). Onça 2: foto john581 (CC BY 2.0).",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Capa nova e ajustes nos cards 2, 3, 4 e 6."
-    },
-    {
-     "versao": 3,
-     "quando": "29/12",
-     "quem": "Claude",
-     "texto": "Capa e miolo refeitos na nova estética do feed."
-    },
-    {
-     "versao": 4,
-     "quando": "30/12",
-     "quem": "Claude",
-     "texto": "Card 2 com a onça-pintada, 6 com o pôr do sol e a paleta, 7 com foto nova. Os cards 2 e 7 têm opções."
-    }
-   ],
-   "slides": [
-    "artes/natureza/01.jpg?v=202612301819",
-    "artes/natureza/02.jpg?v=202612301819",
-    "artes/natureza/03.jpg?v=202612301819",
-    "artes/natureza/04.jpg?v=202612301819",
-    "artes/natureza/05.jpg?v=202612301819",
-    "artes/natureza/06.jpg?v=202612301819",
-    "artes/natureza/07.jpg?v=202612301819"
-   ],
-   "capa": "artes/natureza/capa.jpg?v=202612301819",
-   "opcoes": {
-    "pergunta": "Qual dupla você prefere? (card 2 e card 7)",
-    "itens": [
-     {
-      "rotulo": "Onça 1 com foto 1",
-      "img": "artes/natureza/opcao-a.jpg?v=202612301819"
-     },
-     {
-      "rotulo": "Onça 1 com foto 2",
-      "img": "artes/natureza/opcao-b.jpg?v=202612301819"
-     },
-     {
-      "rotulo": "Onça 2 com foto 1",
-      "img": "artes/natureza/opcao-c.jpg?v=202612301819"
-     },
-     {
-      "rotulo": "Onça 2 com foto 2",
-      "img": "artes/natureza/opcao-d.jpg?v=202612301819"
-     }
-    ]
-   }
+   "capa": "artes/instituto-couto/capa.jpg?v=202612301846",
+   "video": "artes/instituto-couto/video.mp4?v=202612301846"
   },
   {
    "id": "jcezar",
-   "data": "2027-01-21",
+   "data": "2027-01-20",
    "titulo": "JCézar",
    "tipo": "reels",
    "quem": "mari",
@@ -802,14 +740,148 @@
     }
    ],
    "slides": [
-    "artes/jcezar/01.jpg?v=202612301819"
+    "artes/jcezar/01.jpg?v=202612301846"
    ],
-   "capa": "artes/jcezar/capa.jpg?v=202612301819",
-   "video": "artes/jcezar/video.mp4?v=202612301819"
+   "capa": "artes/jcezar/capa.jpg?v=202612301846",
+   "video": "artes/jcezar/video.mp4?v=202612301846"
+  },
+  {
+   "id": "natureza",
+   "data": "2027-01-21",
+   "titulo": "A natureza fez. A gente só copia.",
+   "tipo": "carrossel",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 4,
+   "legenda": "Antes de existir designer, já existia design.\n\nO bico de uma ave, uma concha, um cupinzeiro, a cor do céu no fim da tarde. Muita coisa que a gente chama de inovação começou com alguém reparando no que já estava ali.\n\nNas marcas que eu crio, a pergunta é parecida: o que já existe na sua história que ninguém parou para olhar?\n\nSalva para o dia em que faltar ideia.",
+   "nota": "Card 2: dar crédito na legenda. Onça 1: foto Agência Brasília (CC BY 2.0). Onça 2: foto john581 (CC BY 2.0).",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Capa nova e ajustes nos cards 2, 3, 4 e 6."
+    },
+    {
+     "versao": 3,
+     "quando": "29/12",
+     "quem": "Claude",
+     "texto": "Capa e miolo refeitos na nova estética do feed."
+    },
+    {
+     "versao": 4,
+     "quando": "30/12",
+     "quem": "Claude",
+     "texto": "Card 2 com a onça-pintada, 6 com o pôr do sol e a paleta, 7 com foto nova. Os cards 2 e 7 têm opções."
+    }
+   ],
+   "slides": [
+    "artes/natureza/01.jpg?v=202612301846",
+    "artes/natureza/02.jpg?v=202612301846",
+    "artes/natureza/03.jpg?v=202612301846",
+    "artes/natureza/04.jpg?v=202612301846",
+    "artes/natureza/05.jpg?v=202612301846",
+    "artes/natureza/06.jpg?v=202612301846",
+    "artes/natureza/07.jpg?v=202612301846"
+   ],
+   "capa": "artes/natureza/capa.jpg?v=202612301846",
+   "opcoes": {
+    "pergunta": "Qual dupla você prefere? (card 2 e card 7)",
+    "itens": [
+     {
+      "rotulo": "Onça 1 com foto 1",
+      "img": "artes/natureza/opcao-a.jpg?v=202612301846"
+     },
+     {
+      "rotulo": "Onça 1 com foto 2",
+      "img": "artes/natureza/opcao-b.jpg?v=202612301846"
+     },
+     {
+      "rotulo": "Onça 2 com foto 1",
+      "img": "artes/natureza/opcao-c.jpg?v=202612301846"
+     },
+     {
+      "rotulo": "Onça 2 com foto 2",
+      "img": "artes/natureza/opcao-d.jpg?v=202612301846"
+     }
+    ]
+   }
+  },
+  {
+   "id": "solar",
+   "data": "2027-01-22",
+   "titulo": "Solar do Riacho",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 4,
+   "legenda": "Para quem compra o primeiro imóvel, a planta é importante. Mas a história começa antes dela.\n\nPor isso, o book que criei para o Solar do Riacho abre pela família. Depois vêm o bairro, cada espaço por dentro e, no fim, as chaves na mão.\n\nÉ o material que a equipe comercial usa na venda, no digital e no impresso.\n\nO seu material de vendas começa pela planta ou pela pessoa?",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. Tem imagem de IA na capa: marcar o rótulo ao postar.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Vídeo e capa refeitos com o book final e a logo nova em alta, fundo azul escuro, só Poppins e com a música. Legenda revisada."
+    },
+    {
+     "versao": 3,
+     "quando": "28/12",
+     "quem": "Mari",
+     "texto": "Volta a capa anterior, em alta resolução."
+    },
+    {
+     "versao": 4,
+     "quando": "30/12",
+     "quem": "Claude",
+     "texto": "Capa nova: book aberto na mesa de centro, nas páginas de localização e mapa."
+    }
+   ],
+   "slides": [
+    "artes/solar/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/solar/capa.jpg?v=202612301846",
+   "video": "artes/solar/video.mp4?v=202612301846"
+  },
+  {
+   "id": "brasilia-reels",
+   "data": "2027-01-23",
+   "titulo": "Brasília Iluminação (reels)",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 4,
+   "legenda": "O nome já dizia Brasília. Faltava a marca dizer também.\n\nAs colunas de Niemeyer viraram um feixe de luz dentro do B, e os azulejos de Athos Bulcão, o padrão que aparece no cobogó e no cartão. Dá para reconhecer a marca antes mesmo de ler o nome.\n\nO que da sua cidade poderia estar na sua marca?",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. É o reels: o carrossel deste cliente sai antes.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
+    },
+    {
+     "versao": 3,
+     "quando": "28/12",
+     "quem": "Mari",
+     "texto": "Volta o marrom original da logo na parede, em alta, na capa e na cena final do vídeo."
+    },
+    {
+     "versao": 4,
+     "quando": "30/12",
+     "quem": "Claude",
+     "texto": "Capa refeita para o feed: cartão de visitas."
+    }
+   ],
+   "slides": [
+    "artes/brasilia-reels/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/brasilia-reels/capa.jpg?v=202612301846",
+   "video": "artes/brasilia-reels/video.mp4?v=202612301846"
   },
   {
    "id": "influencer",
-   "data": "2027-01-22",
+   "data": "2027-01-24",
    "titulo": "Não sou influencer. Mas quero te influenciar.",
    "tipo": "carrossel",
    "quem": "mari",
@@ -844,33 +916,63 @@
     }
    ],
    "slides": [
-    "artes/influencer/01.jpg?v=202612301819",
-    "artes/influencer/02.jpg?v=202612301819",
-    "artes/influencer/03.jpg?v=202612301819",
-    "artes/influencer/04.jpg?v=202612301819",
-    "artes/influencer/05.jpg?v=202612301819",
-    "artes/influencer/06.jpg?v=202612301819",
-    "artes/influencer/07.jpg?v=202612301819",
-    "artes/influencer/08.jpg?v=202612301819"
+    "artes/influencer/01.jpg?v=202612301846",
+    "artes/influencer/02.jpg?v=202612301846",
+    "artes/influencer/03.jpg?v=202612301846",
+    "artes/influencer/04.jpg?v=202612301846",
+    "artes/influencer/05.jpg?v=202612301846",
+    "artes/influencer/06.jpg?v=202612301846",
+    "artes/influencer/07.jpg?v=202612301846",
+    "artes/influencer/08.jpg?v=202612301846"
    ],
-   "capa": "artes/influencer/capa.jpg?v=202612301819",
+   "capa": "artes/influencer/capa.jpg?v=202612301846",
    "opcoes": {
     "pergunta": "Qual foto você prefere no card 8?",
     "itens": [
      {
       "rotulo": "Foto A",
-      "img": "artes/influencer/opcao-a.jpg?v=202612301819"
+      "img": "artes/influencer/opcao-a.jpg?v=202612301846"
      },
      {
       "rotulo": "Foto B",
-      "img": "artes/influencer/opcao-b.jpg?v=202612301819"
+      "img": "artes/influencer/opcao-b.jpg?v=202612301846"
      }
     ]
    }
   },
   {
+   "id": "moviatto-reels",
+   "data": "2027-01-28",
+   "titulo": "Moviatto (reels)",
+   "tipo": "reels",
+   "quem": "mari",
+   "status": "planejado",
+   "versao": 3,
+   "legenda": "Dá para uma marca parada parecer que está em movimento?\n\nFoi o que eu busquei no rebranding da Moviatto, produtora audiovisual. A letra M ganhou um rastro de luz, e esse rastro virou padrão. Ele aparece no cartão, no site, na ecobag e nas costas da camiseta.\n\nDe qual aplicação você gostou mais?",
+   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. É o reels: o carrossel deste cliente sai antes.",
+   "historico": [
+    {
+     "versao": 2,
+     "quando": "27/12",
+     "quem": "Mari",
+     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada."
+    },
+    {
+     "versao": 3,
+     "quando": "30/12",
+     "quem": "Claude",
+     "texto": "Capa refeita para o feed: ecobag."
+    }
+   ],
+   "slides": [
+    "artes/moviatto-reels/01.jpg?v=202612301846"
+   ],
+   "capa": "artes/moviatto-reels/capa.jpg?v=202612301846",
+   "video": "artes/moviatto-reels/video.mp4?v=202612301846"
+  },
+  {
    "id": "design-ferramenta",
-   "data": "2027-01-24",
+   "data": "2027-01-30",
    "titulo": "O design é a ferramenta. A vida me ensina a criar.",
    "tipo": "carrossel",
    "quem": "mari",
@@ -899,118 +1001,16 @@
     }
    ],
    "slides": [
-    "artes/design-ferramenta/01.jpg?v=202612301819",
-    "artes/design-ferramenta/02.jpg?v=202612301819",
-    "artes/design-ferramenta/03.jpg?v=202612301819",
-    "artes/design-ferramenta/04.jpg?v=202612301819",
-    "artes/design-ferramenta/05.jpg?v=202612301819",
-    "artes/design-ferramenta/06.jpg?v=202612301819",
-    "artes/design-ferramenta/07.jpg?v=202612301819",
-    "artes/design-ferramenta/08.jpg?v=202612301819"
+    "artes/design-ferramenta/01.jpg?v=202612301846",
+    "artes/design-ferramenta/02.jpg?v=202612301846",
+    "artes/design-ferramenta/03.jpg?v=202612301846",
+    "artes/design-ferramenta/04.jpg?v=202612301846",
+    "artes/design-ferramenta/05.jpg?v=202612301846",
+    "artes/design-ferramenta/06.jpg?v=202612301846",
+    "artes/design-ferramenta/07.jpg?v=202612301846",
+    "artes/design-ferramenta/08.jpg?v=202612301846"
    ],
-   "capa": "artes/design-ferramenta/capa.jpg?v=202612301819"
-  },
-  {
-   "id": "solar",
-   "data": "2027-01-23",
-   "titulo": "Solar do Riacho",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 4,
-   "legenda": "Para quem compra o primeiro imóvel, a planta é importante. Mas a história começa antes dela.\n\nPor isso, o book que criei para o Solar do Riacho abre pela família. Depois vêm o bairro, cada espaço por dentro e, no fim, as chaves na mão.\n\nÉ o material que a equipe comercial usa na venda, no digital e no impresso.\n\nO seu material de vendas começa pela planta ou pela pessoa?",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. Tem imagem de IA na capa: marcar o rótulo ao postar.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Vídeo e capa refeitos com o book final e a logo nova em alta, fundo azul escuro, só Poppins e com a música. Legenda revisada."
-    },
-    {
-     "versao": 3,
-     "quando": "28/12",
-     "quem": "Mari",
-     "texto": "Volta a capa anterior, em alta resolução."
-    },
-    {
-     "versao": 4,
-     "quando": "30/12",
-     "quem": "Claude",
-     "texto": "Capa nova: book aberto na mesa de centro, nas páginas de localização e mapa."
-    }
-   ],
-   "slides": [
-    "artes/solar/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/solar/capa.jpg?v=202612301819",
-   "video": "artes/solar/video.mp4?v=202612301819"
-  },
-  {
-   "id": "brasilia-reels",
-   "data": "2027-01-28",
-   "titulo": "Brasília Iluminação (reels)",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 4,
-   "legenda": "O nome já dizia Brasília. Faltava a marca dizer também.\n\nAs colunas de Niemeyer viraram um feixe de luz dentro do B, e os azulejos de Athos Bulcão, o padrão que aparece no cobogó e no cartão. Dá para reconhecer a marca antes mesmo de ler o nome.\n\nO que da sua cidade poderia estar na sua marca?",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. É o reels: o carrossel deste cliente sai antes.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada. Capa nova."
-    },
-    {
-     "versao": 3,
-     "quando": "28/12",
-     "quem": "Mari",
-     "texto": "Volta o marrom original da logo na parede, em alta, na capa e na cena final do vídeo."
-    },
-    {
-     "versao": 4,
-     "quando": "30/12",
-     "quem": "Claude",
-     "texto": "Capa refeita para o feed: cartão de visitas."
-    }
-   ],
-   "slides": [
-    "artes/brasilia-reels/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/brasilia-reels/capa.jpg?v=202612301819",
-   "video": "artes/brasilia-reels/video.mp4?v=202612301819"
-  },
-  {
-   "id": "moviatto-reels",
-   "data": "2027-01-30",
-   "titulo": "Moviatto (reels)",
-   "tipo": "reels",
-   "quem": "mari",
-   "status": "planejado",
-   "versao": 3,
-   "legenda": "Dá para uma marca parada parecer que está em movimento?\n\nFoi o que eu busquei no rebranding da Moviatto, produtora audiovisual. A letra M ganhou um rastro de luz, e esse rastro virou padrão. Ele aparece no cartão, no site, na ecobag e nas costas da camiseta.\n\nDe qual aplicação você gostou mais?",
-   "nota": "Caso de cliente. O vídeo está com a música para você avaliar. No Instagram, a música entra na hora de postar. É o reels: o carrossel deste cliente sai antes.",
-   "historico": [
-    {
-     "versao": 2,
-     "quando": "27/12",
-     "quem": "Mari",
-     "texto": "Vídeo refeito: ordem que conta a história, enquadramentos novos, só Poppins e com a música. Legenda revisada."
-    },
-    {
-     "versao": 3,
-     "quando": "30/12",
-     "quem": "Claude",
-     "texto": "Capa refeita para o feed: ecobag."
-    }
-   ],
-   "slides": [
-    "artes/moviatto-reels/01.jpg?v=202612301819"
-   ],
-   "capa": "artes/moviatto-reels/capa.jpg?v=202612301819",
-   "video": "artes/moviatto-reels/video.mp4?v=202612301819"
+   "capa": "artes/design-ferramenta/capa.jpg?v=202612301846"
   },
   {
    "id": "ankraz-reels",
@@ -1037,10 +1037,10 @@
     }
    ],
    "slides": [
-    "artes/ankraz-reels/01.jpg?v=202612301819"
+    "artes/ankraz-reels/01.jpg?v=202612301846"
    ],
-   "capa": "artes/ankraz-reels/capa.jpg?v=202612301819",
-   "video": "artes/ankraz-reels/video.mp4?v=202612301819"
+   "capa": "artes/ankraz-reels/capa.jpg?v=202612301846",
+   "video": "artes/ankraz-reels/video.mp4?v=202612301846"
   }
  ],
  "standby": [
@@ -1055,9 +1055,9 @@
    "nota": "Em stand-by desde 23/12/2026: ainda não há vídeo pronto. A vaga de 08/01 continua guardada na prévia do feed no Canva.",
    "historico": [],
    "slides": [
-    "artes/bastidor/01.jpg?v=202612301819"
+    "artes/bastidor/01.jpg?v=202612301846"
    ],
-   "capa": "artes/bastidor/capa.jpg?v=202612301819"
+   "capa": "artes/bastidor/capa.jpg?v=202612301846"
   },
   {
    "id": "como-cria-marca",
@@ -1070,9 +1070,9 @@
    "nota": "Em stand-by desde 23/12/2026: ainda não há vídeo pronto. A vaga de 10/01 continua guardada na prévia do feed no Canva.",
    "historico": [],
    "slides": [
-    "artes/como-cria-marca/01.jpg?v=202612301819"
+    "artes/como-cria-marca/01.jpg?v=202612301846"
    ],
-   "capa": "artes/como-cria-marca/capa.jpg?v=202612301819"
+   "capa": "artes/como-cria-marca/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-2_03",
@@ -1085,9 +1085,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-2_03/01.jpg?v=202612301819"
+    "artes/sb-2_03/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-2_03/capa.jpg?v=202612301819"
+   "capa": "artes/sb-2_03/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-2_09",
@@ -1100,9 +1100,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-2_09/01.jpg?v=202612301819"
+    "artes/sb-2_09/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-2_09/capa.jpg?v=202612301819"
+   "capa": "artes/sb-2_09/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-2_11",
@@ -1115,9 +1115,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-2_11/01.jpg?v=202612301819"
+    "artes/sb-2_11/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-2_11/capa.jpg?v=202612301819"
+   "capa": "artes/sb-2_11/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-3_03",
@@ -1130,9 +1130,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_03/01.jpg?v=202612301819"
+    "artes/sb-3_03/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-3_03/capa.jpg?v=202612301819"
+   "capa": "artes/sb-3_03/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-3_05",
@@ -1145,9 +1145,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_05/01.jpg?v=202612301819"
+    "artes/sb-3_05/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-3_05/capa.jpg?v=202612301819"
+   "capa": "artes/sb-3_05/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-3_10",
@@ -1160,9 +1160,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_10/01.jpg?v=202612301819"
+    "artes/sb-3_10/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-3_10/capa.jpg?v=202612301819"
+   "capa": "artes/sb-3_10/capa.jpg?v=202612301846"
   },
   {
    "id": "sb-3_11",
@@ -1175,9 +1175,9 @@
    "nota": "Só existe a capa, da prévia antiga. Em stand-by desde 23/12/2026.",
    "historico": [],
    "slides": [
-    "artes/sb-3_11/01.jpg?v=202612301819"
+    "artes/sb-3_11/01.jpg?v=202612301846"
    ],
-   "capa": "artes/sb-3_11/capa.jpg?v=202612301819"
+   "capa": "artes/sb-3_11/capa.jpg?v=202612301846"
   },
   {
    "id": "gfa",
@@ -1190,10 +1190,10 @@
    "nota": "Em stand-by a pedido da Mari (27/12/2026).",
    "historico": [],
    "slides": [
-    "artes/gfa/01.jpg?v=202612301819"
+    "artes/gfa/01.jpg?v=202612301846"
    ],
-   "capa": "artes/gfa/capa.jpg?v=202612301819",
-   "video": "artes/gfa/video.mp4?v=202612301819"
+   "capa": "artes/gfa/capa.jpg?v=202612301846",
+   "video": "artes/gfa/video.mp4?v=202612301846"
   }
  ],
  "no_ar": [
@@ -1201,67 +1201,67 @@
    "link": "https://www.instagram.com/studioluz.brand/p/DZnD86sRe8B/",
    "tipo": "post",
    "fixado": true,
-   "capa": "artes/no-ar/01.jpg?v=202612301819"
+   "capa": "artes/no-ar/01.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/amarianaluz/reel/DZ8kHUhPzHs/",
    "tipo": "reels",
    "fixado": true,
-   "capa": "artes/no-ar/02.jpg?v=202612301819"
+   "capa": "artes/no-ar/02.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZnDW4lRVCp/",
    "tipo": "post",
    "fixado": true,
-   "capa": "artes/no-ar/03.jpg?v=202612301819"
+   "capa": "artes/no-ar/03.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/amarianaluz/reel/DaNtrlLxcsw/",
    "tipo": "reels",
    "fixado": false,
-   "capa": "artes/no-ar/04.jpg?v=202612301819"
+   "capa": "artes/no-ar/04.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZnDx6PxXnM/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/05.jpg?v=202612301819"
+   "capa": "artes/no-ar/05.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoNpi_DO-_/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/06.jpg?v=202612301819"
+   "capa": "artes/no-ar/06.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoN0hpjPme/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/07.jpg?v=202612301819"
+   "capa": "artes/no-ar/07.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoNT2xjLbo/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/08.jpg?v=202612301819"
+   "capa": "artes/no-ar/08.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoNdbRDF2U/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/09.jpg?v=202612301819"
+   "capa": "artes/no-ar/09.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoOBPEjIIX/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/10.jpg?v=202612301819"
+   "capa": "artes/no-ar/10.jpg?v=202612301846"
   },
   {
    "link": "https://www.instagram.com/studioluz.brand/p/DZoPH3fjHu8/",
    "tipo": "post",
    "fixado": false,
-   "capa": "artes/no-ar/11.jpg?v=202612301819"
+   "capa": "artes/no-ar/11.jpg?v=202612301846"
   }
  ],
  "respostas": []
